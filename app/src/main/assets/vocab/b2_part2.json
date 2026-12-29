@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "b2_0101",
+    "word": "accelerate",
+    "meaning_fa": "شتاب گرفتن، سرعت بخشیدن",
+    "phonetic": "/əkˈseləreɪt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Daily review can accelerate language learning.",
+        "fa": "مرور روزانه می‌تواند یادگیری زبان را سرعت ببخشد."
+      },
+      {
+        "en": "The driver accelerated smoothly onto the highway.",
+        "fa": "راننده به‌آرامی در بزرگراه شتاب گرفت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0102",
+    "word": "accomplish",
+    "meaning_fa": "به انجام رساندن، موفق شدن",
+    "phonetic": "/əˈkɑːmplɪʃ/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "You can accomplish a lot in ten focused minutes.",
+        "fa": "در ده دقیقه متمرکز می‌توانی کارهای زیادی انجام دهی."
+      },
+      {
+        "en": "She accomplished every goal on her list.",
+        "fa": "او تمام هدف‌های فهرستش را محقق کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0103",
+    "word": "acknowledge",
+    "meaning_fa": "تصدیق کردن، قدردانی کردن",
+    "phonetic": "/əkˈnɑːlɪdʒ/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Acknowledge small wins to stay encouraged.",
+        "fa": "برای حفظ انگیزه به موفقیت‌های کوچک توجه کن."
+      },
+      {
+        "en": "He acknowledged his mistake right away.",
+        "fa": "او بلافاصله اشتباهش را پذیرفت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0104",
+    "word": "acquire",
+    "meaning_fa": "به دست آوردن، فرا گرفتن",
+    "phonetic": "/əˈkwaɪər/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Children acquire spoken words through listening.",
+        "fa": "کودکان واژه‌های گفتاری را از طریق شنیدن می‌آموزند."
+      },
+      {
+        "en": "She acquired strong editing skills at work.",
+        "fa": "او مهارت‌های ویرایش قوی در محل کار به دست آورد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0105",
+    "word": "advocate",
+    "meaning_fa": "حمایت کردن، مدافع",
+    "phonetic": "/ˈædvəkeɪt/",
+    "pos_fa": "فعل / اسم",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Many teachers advocate spaced repetition.",
+        "fa": "بسیاری از معلمان از تکرار فاصله‌دار حمایت می‌کنند."
+      },
+      {
+        "en": "He is an advocate for clean public transit.",
+        "fa": "او حامی حمل‌ونقل عمومی پاک است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0106",
+    "word": "allocate",
+    "meaning_fa": "اختصاص دادن، تخصیص دادن",
+    "phonetic": "/ˈæləkeɪt/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Allocate five quiet minutes each morning.",
+        "fa": "هر صبح پنج دقیقه آرام اختصاص بده."
+      },
+      {
+        "en": "The city allocated funds to repair bridges.",
+        "fa": "شهر بودجه‌ای برای تعمیر پل‌ها تخصیص داد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0107",
+    "word": "alternative",
+    "meaning_fa": "جایگزین، گزینه دیگر",
+    "phonetic": "/ɔːlˈtɜːrnətɪv/",
+    "pos_fa": "اسم / صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Inexact alarms provide a reliable alternative.",
+        "fa": "آلارم‌های غیردقیق جایگزین مطمئنی فراهم می‌کنند."
+      },
+      {
+        "en": "Let's explore an alternative route home.",
+        "fa": "بیایید مسیر جایگزینی برای بازگشت بررسی کنیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0108",
+    "word": "anticipate",
+    "meaning_fa": "پیش‌بینی کردن، انتظار داشتن",
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "We anticipate heavier traffic after five.",
+        "fa": "انتظار داریم بعد از ساعت پنج ترافیک سنگین‌تر شود."
+      },
+      {
+        "en": "Good plans anticipate minor setbacks.",
+        "fa": "برنامه‌های خوب موانع کوچک را پیش‌بینی می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0109",
+    "word": "appreciate",
+    "meaning_fa": "قدردانی کردن، درک کردن",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "I truly appreciate your honest feedback.",
+        "fa": "واقعاً از بازخورد صادقانه‌ات قدردانی می‌کنم."
+      },
+      {
+        "en": "She learned to appreciate quiet mornings.",
+        "fa": "او یاد گرفت از صبح‌های آرام لذت ببرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0110",
+    "word": "approximate",
+    "meaning_fa": "تقریبی، نزدیک به",
+    "phonetic": "/əˈprɑːksɪmət/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Give an approximate time for arrival.",
+        "fa": "یک زمان تقریبی برای رسیدن بگو."
+      },
+      {
+        "en": "The approximate cost fits our budget.",
+        "fa": "هزینه تقریبی با بودجه ما هماهنگ است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0111",
+    "word": "articulate",
+    "meaning_fa": "واضح بیان کردن، رسا",
+    "phonetic": "/ɑːrˈtɪkjuleɪt/",
+    "pos_fa": "فعل / صفت",
+    "examples": [
+      {
+        "en": "Reading aloud helps articulate tricky sounds.",
+        "fa": "بلندخوانی به ادای واضح صداهای دشوار کمک می‌کند."
+      },
+      {
+        "en": "She is an articulate and calm speaker.",
+        "fa": "او سخنرانی رسا و آرام است."
+      }
+    ],
+    "level": "B2",
+    "category": "abstract"
+  },
+  {
+    "id": "b2_0112",
+    "word": "attribute",
+    "meaning_fa": "نسبت دادن، ویژگی",
+    "phonetic": "/ˈætrɪbjuːt/",
+    "pos_fa": "اسم / فعل",
+    "examples": [
+      {
+        "en": "Patience is a valuable learning attribute.",
+        "fa": "صبر ویژگی ارزشمندی در یادگیری است."
+      },
+      {
+        "en": "He attributed success to steady habits.",
+        "fa": "او موفقیت را به عادت‌های مستمر نسبت داد."
+      }
+    ],
+    "level": "B2",
+    "category": "abstract"
+  },
+  {
+    "id": "b2_0113",
+    "word": "beneficial",
+    "meaning_fa": "سودمند، مفید",
+    "phonetic": "/ˌbenɪˈfɪʃəl/",
+    "pos_fa": "صفت",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Evening walks are beneficial for deep sleep.",
+        "fa": "پیاده‌روی شبانه برای خواب عمیق مفید است."
+      },
+      {
+        "en": "Mixing review modes is highly beneficial.",
+        "fa": "ترکیب روش‌های مرور بسیار سودمند است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0114",
+    "word": "broaden",
+    "meaning_fa": "گسترده کردن، وسعت بخشیدن",
+    "phonetic": "/ˈbrɔːdən/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Reading widely will broaden your vocabulary.",
+        "fa": "مطالعه گسترده دایره واژگانت را وسعت می‌بخشد."
+      },
+      {
+        "en": "Travel helps broaden personal horizons.",
+        "fa": "سفر به گسترش افق دید شخصی کمک می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0115",
+    "word": "coherent",
+    "meaning_fa": "منسجم، هماهنگ",
+    "phonetic": "/koʊˈhɪrənt/",
+    "pos_fa": "صفت",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Present your ideas in a coherent order.",
+        "fa": "ایده‌هایت را با ترتیبی منسجم ارائه بده."
+      },
+      {
+        "en": "The guide offers a coherent study plan.",
+        "fa": "راهنما برنامه مطالعه منسجمی ارائه می‌دهد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0116",
+    "word": "coincide",
+    "meaning_fa": "هم‌زمان شدن، منطبق بودن",
+    "phonetic": "/ˌkoʊɪnˈsaɪd/",
+    "pos_fa": "فعل",
+    "category": "time",
+    "examples": [
+      {
+        "en": "The festival coincides with the first day of spring.",
+        "fa": "جشنواره با اولین روز بهار هم‌زمان می‌شود."
+      },
+      {
+        "en": "Our free evenings rarely coincide.",
+        "fa": "عصرهای آزاد ما به‌ندرت با هم هم‌زمان می‌شوند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0117",
+    "word": "comprehensive",
+    "meaning_fa": "جامع، فراگیر",
+    "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+    "pos_fa": "صفت",
+    "category": "education",
+    "examples": [
+      {
+        "en": "This app provides a comprehensive offline guide.",
+        "fa": "این برنامه راهنمای جامع و آفلاینی ارائه می‌دهد."
+      },
+      {
+        "en": "She wrote a comprehensive project summary.",
+        "fa": "او خلاصه جامعی از پروژه نوشت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0118",
+    "word": "compromise",
+    "meaning_fa": "مصالحه، توافق میانه",
+    "phonetic": "/ˈkɑːmprəmaɪz/",
+    "pos_fa": "اسم / فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Both sides found a fair compromise.",
+        "fa": "هر دو طرف به توافق منصفانه‌ای رسیدند."
+      },
+      {
+        "en": "Never compromise readability for decoration.",
+        "fa": "هرگز خوانایی را فدای تزیینات نکن."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0119",
+    "word": "conceive",
+    "meaning_fa": "تصور کردن، ابداع کردن",
+    "phonetic": "/kənˈsiːv/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "They conceived a simpler way to share notes.",
+        "fa": "آن‌ها روش ساده‌تری برای اشتراک یادداشت‌ها طراحی کردند."
+      },
+      {
+        "en": "It is hard to conceive life without books.",
+        "fa": "تصور زندگی بدون کتاب دشوار است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0120",
+    "word": "concise",
+    "meaning_fa": "مختصر و مفید، موجز",
+    "phonetic": "/kənˈsaɪs/",
+    "pos_fa": "صفت",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Write concise definitions on flashcards.",
+        "fa": "روی فلش‌کارت‌ها تعریف‌های مختصر و مفید بنویس."
+      },
+      {
+        "en": "His presentation was clear and concise.",
+        "fa": "ارائه او شفاف و موجز بود."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0121",
+    "word": "constrain",
+    "meaning_fa": "محدود کردن، مقید کردن",
+    "phonetic": "/kənˈstreɪn/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Battery savers may constrain background alarms.",
+        "fa": "ذخیره‌ساز باتری ممکن است آلارم پس‌زمینه را محدود کند."
+      },
+      {
+        "en": "Time limits constrained our discussion.",
+        "fa": "محدودیت زمان گفت‌وگوی ما را کوتاه کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0122",
+    "word": "contemporary",
+    "meaning_fa": "معاصر، امروزی",
+    "phonetic": "/kənˈtempəreri/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "She studies contemporary Persian literature.",
+        "fa": "او ادبیات معاصر فارسی را مطالعه می‌کند."
+      },
+      {
+        "en": "Contemporary phones feature crisp screens.",
+        "fa": "گوشی‌های امروزی صفحه‌نمایش‌های بسیار شفافی دارند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0123",
+    "word": "convey",
+    "meaning_fa": "منتقل کردن، رساندن مفهوم",
+    "phonetic": "/kənˈveɪ/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Short sentences convey meaning more clearly.",
+        "fa": "جمله‌های کوتاه معنی را واضح‌تر منتقل می‌کنند."
+      },
+      {
+        "en": "His smile conveyed genuine warmth.",
+        "fa": "لبخند او گرمای واقعی را نشان می‌داد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0124",
+    "word": "coordinate",
+    "meaning_fa": "هماهنگ کردن",
+    "phonetic": "/koʊˈɔːrdɪneɪt/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Coordinate your study time with rest breaks.",
+        "fa": "زمان مطالعه‌ات را با استراحت‌ها هماهنگ کن."
+      },
+      {
+        "en": "She coordinated the entire workshop smoothly.",
+        "fa": "او کل کارگاه را به‌آرامی هماهنگ کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0125",
+    "word": "criteria",
+    "meaning_fa": "معیارها، شاخص‌ها",
+    "phonetic": "/kraɪˈtɪriə/",
+    "pos_fa": "اسم",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Check all quality criteria before releasing.",
+        "fa": "قبل از انتشار تمام معیارهای کیفیت را بررسی کن."
+      },
+      {
+        "en": "Clarity and accuracy are our main criteria.",
+        "fa": "وضوح و دقت معیارهای اصلی ما هستند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0126",
+    "word": "cultivate",
+    "meaning_fa": "پرورش دادن، ایجاد کردن",
+    "phonetic": "/ˈkʌltɪveɪt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Cultivate curiosity in everyday reading.",
+        "fa": "کنجکاوی را در مطالعه روزمره پرورش بده."
+      },
+      {
+        "en": "They cultivate roses in the sunny garden.",
+        "fa": "آن‌ها در باغ آفتابی گل سرخ پرورش می‌دهند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0127",
+    "word": "deliberate",
+    "meaning_fa": "عمدی، آگاهانه، با تأمل",
+    "phonetic": "/dɪˈlɪbərət/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Deliberate practice speeds up fluency.",
+        "fa": "تمرین آگاهانه تسلط را سریع‌تر می‌کند."
+      },
+      {
+        "en": "He took a deliberate pause before replying.",
+        "fa": "او قبل از پاسخ دادن مکثی حساب‌شده کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0128",
+    "word": "derive",
+    "meaning_fa": "برگرفته شدن، استنتاج کردن",
+    "phonetic": "/dɪˈraɪv/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Statistics derive directly from real records.",
+        "fa": "آمارها مستقیماً از داده‌های واقعی به دست می‌آیند."
+      },
+      {
+        "en": "Many English words derive from Latin.",
+        "fa": "بسیاری از واژه‌های انگلیسی ریشه لاتین دارند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0129",
+    "word": "diminish",
+    "meaning_fa": "کاهش یافتن، کم کردن",
+    "phonetic": "/dɪˈmɪnɪʃ/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Confusion will diminish after repeated exposure.",
+        "fa": "سردرگمی پس از مواجهه مکرر کاهش می‌یابد."
+      },
+      {
+        "en": "Nothing can diminish your steady progress.",
+        "fa": "هیچ چیز نمی‌تواند پیشرفت مداومت را کم کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0130",
+    "word": "disclose",
+    "meaning_fa": "آشکار کردن، فاش کردن",
+    "phonetic": "/dɪsˈkloʊz/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "The app never discloses personal notes.",
+        "fa": "برنامه هرگز یادداشت‌های شخصی را افشا نمی‌کند."
+      },
+      {
+        "en": "She chose not to disclose private details.",
+        "fa": "او ترجیح داد جزئیات خصوصی را بیان نکند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0131",
+    "word": "diverse",
+    "meaning_fa": "متنوع، گوناگون",
+    "phonetic": "/daɪˈvɜːrs/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Diverse quiz modes keep learning engaging.",
+        "fa": "روش‌های متنوع آزمون یادگیری را جذاب نگه می‌دارند."
+      },
+      {
+        "en": "The market offers diverse local spices.",
+        "fa": "بازار ادویه‌های محلی متنوعی عرضه می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0132",
+    "word": "elaborate",
+    "meaning_fa": "مفصل توضیح دادن، پرجزئیات",
+    "phonetic": "/ɪˈlæbəreɪt/",
+    "pos_fa": "فعل / صفت",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Could you elaborate on the final point?",
+        "fa": "می‌توانی نکته پایانی را بیشتر توضیح بدهی؟"
+      },
+      {
+        "en": "They admired the elaborate tile artwork.",
+        "fa": "آن‌ها کاشی‌کاری پرجزئیات را تحسین کردند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0133",
+    "word": "emerge",
+    "meaning_fa": "پدیدار شدن، ظاهر شدن",
+    "phonetic": "/ɪˈmɜːrdʒ/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Clear patterns emerge after two weeks.",
+        "fa": "الگوهای واضح پس از دو هفته نمایان می‌شوند."
+      },
+      {
+        "en": "Stars emerged once the clouds parted.",
+        "fa": "وقتی ابرها کنار رفتند ستاره‌ها ظاهر شدند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0134",
+    "word": "encounter",
+    "meaning_fa": "روبه‌رو شدن، برخورد کردن",
+    "phonetic": "/ɪnˈkaʊntər/",
+    "pos_fa": "فعل / اسم",
+    "examples": [
+      {
+        "en": "Add unfamiliar words you encounter in books.",
+        "fa": "واژه‌های ناآشنایی را که در کتاب می‌بینی اضافه کن."
+      },
+      {
+        "en": "We encountered zero errors offline.",
+        "fa": "در حالت آفلاین با هیچ خطایی روبه‌رو نشدیم."
+      }
+    ],
+    "level": "B2",
+    "category": "abstract"
+  },
+  {
+    "id": "b2_0135",
+    "word": "endure",
+    "meaning_fa": "دوام آوردن، تحمل کردن",
+    "phonetic": "/ɪnˈdʊr/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Strong habits endure through busy seasons.",
+        "fa": "عادت‌های قوی در روزهای شلوغ دوام می‌آورند."
+      },
+      {
+        "en": "The stone bridge endured for centuries.",
+        "fa": "پل سنگی قرن‌ها پایدار ماند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0136",
+    "word": "equivalent",
+    "meaning_fa": "معادل، هم‌ارز",
+    "phonetic": "/ɪˈkwɪvələnt/",
+    "pos_fa": "صفت / اسم",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Find the closest Persian equivalent first.",
+        "fa": "ابتدا نزدیک‌ترین معادل فارسی را پیدا کن."
+      },
+      {
+        "en": "One hour equals the equivalent of sixty minutes.",
+        "fa": "یک ساعت معادل شصت دقیقه است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0137",
+    "word": "exclude",
+    "meaning_fa": "مستثنا کردن، کنار گذاشتن",
+    "phonetic": "/ɪkˈskluːd/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Reminders exclude mastered and suspended words.",
+        "fa": "یادآورها واژه‌های مسلط‌شده و معلق را حذف می‌کنند."
+      },
+      {
+        "en": "Do not exclude offline users from features.",
+        "fa": "کاربران آفلاین را از امکانات محروم نکن."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0138",
+    "word": "explicit",
+    "meaning_fa": "صریح، روشن و واضح",
+    "phonetic": "/ɪkˈsplɪsɪt/",
+    "pos_fa": "صفت",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Always ask for explicit confirmation before resetting.",
+        "fa": "قبل از بازنشانی همیشه تأیید صریح بگیر."
+      },
+      {
+        "en": "She left explicit instructions for watering plants.",
+        "fa": "او دستورالعمل روشنی برای آبیاری گیاهان گذاشت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0139",
+    "word": "facilitate",
+    "meaning_fa": "آسان کردن، تسهیل کردن",
+    "phonetic": "/fəˈsɪlɪteɪt/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Clean design facilitates quick daily review.",
+        "fa": "طراحی تمیز مرور سریع روزانه را آسان می‌کند."
+      },
+      {
+        "en": "Audio buttons facilitate listening practice.",
+        "fa": "دکمه‌های صوتی تمرین شنیدن را تسهیل می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0140",
+    "word": "feasible",
+    "meaning_fa": "عملی، شدنی، امکان‌پذیر",
+    "phonetic": "/ˈfiːzəbəl/",
+    "pos_fa": "صفت",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Five words daily is a feasible routine.",
+        "fa": "پنج واژه در روز برنامه‌ای کاملاً عملی است."
+      },
+      {
+        "en": "We picked the most feasible schedule option.",
+        "fa": "شدنی‌ترین گزینه زمانی را انتخاب کردیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0141",
+    "word": "fluctuate",
+    "meaning_fa": "نوسان داشتن، متغیر بودن",
+    "phonetic": "/ˈflʌktʃueɪt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Motivation can fluctuate from day to day.",
+        "fa": "انگیزه ممکن است از روزی به روز دیگر نوسان داشته باشد."
+      },
+      {
+        "en": "Spring temperatures fluctuate between dawn and noon.",
+        "fa": "دمای بهار بین صبح و ظهر تغییر می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0142",
+    "word": "foster",
+    "meaning_fa": "پرورش دادن، تقویت کردن",
+    "phonetic": "/ˈfɔːstər/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Gentle reminders foster steady progress.",
+        "fa": "یادآورهای ملایم پیشرفت مداوم را تقویت می‌کنند."
+      },
+      {
+        "en": "The library fosters a love of reading.",
+        "fa": "کتابخانه علاقه به مطالعه را پرورش می‌دهد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0143",
+    "word": "framework",
+    "meaning_fa": "چارچوب، ساختار",
+    "phonetic": "/ˈfreɪmwɜːrk/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Spaced repetition offers a clear learning framework.",
+        "fa": "تکرار فاصله‌دار چارچوب یادگیری مشخصی دارد."
+      },
+      {
+        "en": "They built a solid framework for testing.",
+        "fa": "آن‌ها چارچوب محکمی برای آزمون‌سازی ساختند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0144",
+    "word": "genuine",
+    "meaning_fa": "واقعی، خالص، صادقانه",
+    "phonetic": "/ˈdʒenjuɪn/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Show genuine curiosity about new phrases.",
+        "fa": "نسبت به عبارت‌های جدید کنجکاوی واقعی نشان بده."
+      },
+      {
+        "en": "He offered a genuine apology afterward.",
+        "fa": "او پس از آن عذرخواهی صادقانه‌ای کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0145",
+    "word": "guarantee",
+    "meaning_fa": "تضمین کردن، ضمانت",
+    "phonetic": "/ˌɡærənˈtiː/",
+    "pos_fa": "فعل / اسم",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Transactions guarantee safe backup imports.",
+        "fa": "تراکنش‌ها واردسازی امن پشتیبان را تضمین می‌کنند."
+      },
+      {
+        "en": "Daily practice cannot guarantee perfection, only growth.",
+        "fa": "تمرین روزانه بی‌نقصی را نه، بلکه رشد را تضمین می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0146",
+    "word": "hesitate",
+    "meaning_fa": "تردید کردن، درنگ کردن",
+    "phonetic": "/ˈhezɪteɪt/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Don't hesitate to tap Undo after a slip.",
+        "fa": "بعد از اشتباه لمسی برای واگرد درنگ نکن."
+      },
+      {
+        "en": "She paused without hesitating to help.",
+        "fa": "او بدون تردید برای کمک کردن ایستاد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0147",
+    "word": "implement",
+    "meaning_fa": "اجرا کردن، پیاده‌سازی کردن",
+    "phonetic": "/ˈɪmplɪment/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "We implemented reliable offline backup support.",
+        "fa": "پشتیبانی مطمئن پشتیبان آفلاین را پیاده‌سازی کردیم."
+      },
+      {
+        "en": "Implement one tiny habit at a time.",
+        "fa": "هر بار یک عادت کوچک را اجرا کن."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0148",
+    "word": "imply",
+    "meaning_fa": "اشاره ضمنی داشتن، رساندن",
+    "phonetic": "/ɪmˈplaɪ/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "An assignment does not imply mastery yet.",
+        "fa": "تخصیص واژه هنوز به معنی تسلط بر آن نیست."
+      },
+      {
+        "en": "Her calm tone implied complete confidence.",
+        "fa": "لحن آرام او نشان از اطمینان کامل داشت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0149",
+    "word": "incentive",
+    "meaning_fa": "انگیزه، مشوق",
+    "phonetic": "/ɪnˈsentɪv/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Streaks act as a friendly daily incentive.",
+        "fa": "رکوردها مانند یک مشوق دوستانه روزانه عمل می‌کنند."
+      },
+      {
+        "en": "Discounted tickets gave students an incentive.",
+        "fa": "بلیت‌های تخفیف‌دار انگیزه‌ای به دانشجویان داد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0150",
+    "word": "incorporate",
+    "meaning_fa": "در بر گرفتن، گنجاندن",
+    "phonetic": "/ɪnˈkɔːrpəreɪt/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Incorporate listening into every review session.",
+        "fa": "شنیدن را در هر جلسه مرور بگنجان."
+      },
+      {
+        "en": "The design incorporates Persian numerals.",
+        "fa": "طراحی از اعداد فارسی استفاده می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0151",
+    "word": "inevitable",
+    "meaning_fa": "اجتناب‌ناپذیر، حتمی",
+    "phonetic": "/ɪnˈevɪtəbəl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Occasional mistakes are inevitable while learning.",
+        "fa": "اشتباهات گاه‌به‌گاه هنگام یادگیری طبیعی‌اند."
+      },
+      {
+        "en": "Autumn rain is inevitable in the north.",
+        "fa": "باران پاییزی در شمال حتمی است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0152",
+    "word": "inherit",
+    "meaning_fa": "به ارث بردن",
+    "phonetic": "/ɪnˈherɪt/",
+    "pos_fa": "فعل",
+    "category": "family",
+    "examples": [
+      {
+        "en": "She inherited her love of poetry from grandpa.",
+        "fa": "او علاقه به شعر را از پدربزرگش به ارث برد."
+      },
+      {
+        "en": "New styles inherit the global font scale.",
+        "fa": "سبک‌های جدید مقیاس فونت عمومی را به ارث می‌برند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0153",
+    "word": "initiative",
+    "meaning_fa": "ابتکار عمل، اقدام",
+    "phonetic": "/ɪˈnɪʃətɪv/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "She took the initiative to organize notes.",
+        "fa": "او ابتکار مرتب‌سازی یادداشت‌ها را به دست گرفت."
+      },
+      {
+        "en": "The reading initiative welcomed fifty teens.",
+        "fa": "طرح کتابخوانی میزبان پنجاه نوجوان بود."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0154",
+    "word": "insight",
+    "meaning_fa": "بینش، درک عمیق",
+    "phonetic": "/ˈɪnsaɪt/",
+    "pos_fa": "اسم",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Statistics offer helpful insight into weak words.",
+        "fa": "آمارها دید مفیدی درباره واژه‌های دشوار می‌دهند."
+      },
+      {
+        "en": "His lecture gave fresh insight on history.",
+        "fa": "سخنرانی او بینش تازه‌ای درباره تاریخ داد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0155",
+    "word": "integrate",
+    "meaning_fa": "یکپارچه کردن، ادغام کردن",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Integrate review into your bus ride home.",
+        "fa": "مرور را با مسیر برگشت در اتوبوس هماهنگ کن."
+      },
+      {
+        "en": "The widget integrates smoothly with Room.",
+        "fa": "ویجت به‌خوبی با دیتابیس یکپارچه می‌شود."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0156",
+    "word": "integrity",
+    "meaning_fa": "درستی، یکپارچگی داده‌ها",
+    "phonetic": "/ɪnˈteɡrəti/",
+    "pos_fa": "اسم",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Database migrations preserve full data integrity.",
+        "fa": "مهاجرت‌های پایگاه‌داده یکپارچگی داده‌ها را حفظ می‌کنند."
+      },
+      {
+        "en": "We admire leaders with quiet integrity.",
+        "fa": "ما رهبران درستکار را تحسین می‌کنیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0157",
+    "word": "interval",
+    "meaning_fa": "فاصله زمانی، بازه",
+    "phonetic": "/ˈɪntərvəl/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Keep a forty-five-minute interval between alerts.",
+        "fa": "بین اعلان‌ها فاصله ۴۵ دقیقه‌ای نگه دار."
+      },
+      {
+        "en": "Review intervals expand after correct answers.",
+        "fa": "فاصله‌های مرور پس از پاسخ درست طولانی‌تر می‌شوند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0158",
+    "word": "justify",
+    "meaning_fa": "توجیه کردن، دلیل آوردن",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Every permission should clearly justify its use.",
+        "fa": "هر دسترسی باید دلیل استفاده روشنی داشته باشد."
+      },
+      {
+        "en": "He justified the decision with solid data.",
+        "fa": "او تصمیم را با داده‌های محکم توجیه کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0159",
+    "word": "manual",
+    "meaning_fa": "دستی، دفترچه راهنما",
+    "phonetic": "/ˈmænjuəl/",
+    "pos_fa": "صفت / اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Users can make a manual level adjustment.",
+        "fa": "کاربران می‌توانند سطح را به‌صورت دستی تغییر دهند."
+      },
+      {
+        "en": "Read the concise troubleshooting manual first.",
+        "fa": "ابتدا راهنمای کوتاه رفع اشکال را بخوان."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0160",
+    "word": "mature",
+    "meaning_fa": "پخته، بالغ، کامل",
+    "phonetic": "/məˈtʊr/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Consistent effort produces mature fluency.",
+        "fa": "تلاش مداوم به تسلطی پخته می‌انجامد."
+      },
+      {
+        "en": "He handled the disagreement in a mature way.",
+        "fa": "او اختلاف را به شکلی پخته مدیریت کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0161",
+    "word": "mechanism",
+    "meaning_fa": "سازوکار، مکانیسم",
+    "phonetic": "/ˈmekənɪzəm/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "An undo mechanism prevents accidental loss.",
+        "fa": "سازوکار واگرد از حذف ناخواسته جلوگیری می‌کند."
+      },
+      {
+        "en": "Spacing is a simple memory mechanism.",
+        "fa": "فاصله‌گذاری مکانیسم ساده‌ای برای حافظه است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0162",
+    "word": "migrate",
+    "meaning_fa": "مهاجرت کردن، منتقل کردن",
+    "phonetic": "/ˈmaɪɡreɪt/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Safely migrate old records without losing progress.",
+        "fa": "رکوردهای قدیمی را بدون از دست رفتن پیشرفت منتقل کن."
+      },
+      {
+        "en": "Birds migrate south before winter arrives.",
+        "fa": "پرندگان قبل از آمدن زمستان به جنوب مهاجرت می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0163",
+    "word": "minimal",
+    "meaning_fa": "حداقلی، بسیار کم، ساده",
+    "phonetic": "/ˈmɪnɪməl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Minimal visual clutter improves reading comfort.",
+        "fa": "شلوغی بصری حداقلی راحتی خواندن را بالا می‌برد."
+      },
+      {
+        "en": "The update takes minimal storage space.",
+        "fa": "به‌روزرسانی فضای ذخیره‌سازی کمی می‌گیرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0164",
+    "word": "modify",
+    "meaning_fa": "اصلاح کردن، تغییر دادن",
+    "phonetic": "/ˈmɑːdɪfaɪ/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Modify active reminder hours anytime you like.",
+        "fa": "ساعت‌های فعال یادآور را هر زمان خواستید تغییر دهید."
+      },
+      {
+        "en": "You can modify custom words freely.",
+        "fa": "می‌توانید واژه‌های شخصی را آزادانه ویرایش کنید."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0165",
+    "word": "monitor",
+    "meaning_fa": "نظارت کردن، پایش کردن",
+    "phonetic": "/ˈmɑːnɪtər/",
+    "pos_fa": "فعل / اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Monitor reminder health inside Settings.",
+        "fa": "وضعیت سلامت یادآورها را در تنظیمات پایش کن."
+      },
+      {
+        "en": "Teachers monitor reading speed across terms.",
+        "fa": "معلمان سرعت خواندن را در طول ترم‌ها بررسی می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0166",
+    "word": "mutual",
+    "meaning_fa": "متقابل، مشترک",
+    "phonetic": "/ˈmjuːtʃuəl/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "We met through a mutual university friend.",
+        "fa": "از طریق یک دوست مشترک دانشگاهی آشنا شدیم."
+      },
+      {
+        "en": "Strong teams grow on mutual respect.",
+        "fa": "تیم‌های قوی بر پایه احترام متقابل رشد می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0167",
+    "word": "navigate",
+    "meaning_fa": "مسیریابی کردن، حرکت در برنامه",
+    "phonetic": "/ˈnævɪɡeɪt/",
+    "pos_fa": "فعل",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Right-to-left menus feel easy to navigate.",
+        "fa": "منوهای راست‌به‌چپ برای پیمایش راحت هستند."
+      },
+      {
+        "en": "He navigated the old bazaar confidently.",
+        "fa": "او در بازار قدیمی با اطمینان مسیر را پیدا کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0168",
+    "word": "neutral",
+    "meaning_fa": "خنثی، بی‌طرف",
+    "phonetic": "/ˈnuːtrəl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Choose a neutral background for long reading.",
+        "fa": "برای مطالعه طولانی پس‌زمینه خنثی انتخاب کن."
+      },
+      {
+        "en": "Keep your tone calm and neutral.",
+        "fa": "لحنت را آرام و بی‌طرف نگه دار."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0169",
+    "word": "notion",
+    "meaning_fa": "مفهوم، ایده، تصور",
+    "phonetic": "/ˈnoʊʃən/",
+    "pos_fa": "اسم",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "She challenged the notion that English is hard.",
+        "fa": "او این تصور را که انگلیسی سخت است به چالش کشید."
+      },
+      {
+        "en": "The notion of tiny habits changed everything.",
+        "fa": "ایده عادت‌های کوچک همه‌چیز را تغییر داد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0170",
+    "word": "nuance",
+    "meaning_fa": "تفاوت ظریف، نکته باریک",
+    "phonetic": "/ˈnuːɑːns/",
+    "pos_fa": "اسم",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Context reveals each subtle word nuance.",
+        "fa": "متن هر تفاوت ظریف معنایی را آشکار می‌کند."
+      },
+      {
+        "en": "Her translation captured every nuance nicely.",
+        "fa": "ترجمه او تمام ظرافت‌ها را به‌خوبی منتقل کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0171",
+    "word": "obtain",
+    "meaning_fa": "به دست آوردن، کسب کردن",
+    "phonetic": "/əbˈteɪn/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Obtain offline voices from system settings.",
+        "fa": "صداهای آفلاین را از تنظیمات سیستم دریافت کن."
+      },
+      {
+        "en": "She obtained a scholarship for graduate study.",
+        "fa": "او بورسیه‌ای برای تحصیلات تکمیلی به دست آورد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0172",
+    "word": "occur",
+    "meaning_fa": "رخ دادن، اتفاق افتادن",
+    "phonetic": "/əˈkɜːr/",
+    "pos_fa": "فعل",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Rollovers occur once each Tehran morning.",
+        "fa": "تنظیم برنامه روزانه یک بار در هر روز تهران انجام می‌شود."
+      },
+      {
+        "en": "Errors rarely occur after thorough validation.",
+        "fa": "پس از اعتبارسنجی دقیق به‌ندرت خطا رخ می‌دهد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0173",
+    "word": "optional",
+    "meaning_fa": "اختیاری",
+    "phonetic": "/ˈɑːpʃənəl/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The twenty-question placement test is optional.",
+        "fa": "آزمون تعیین سطح بیست‌سؤالی اختیاری است."
+      },
+      {
+        "en": "Adding personal notes is completely optional.",
+        "fa": "افزودن یادداشت شخصی کاملاً اختیاری است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0174",
+    "word": "overdue",
+    "meaning_fa": "عقب‌افتاده، سررسیدگذشته",
+    "phonetic": "/ˌoʊvərˈduː/",
+    "pos_fa": "صفت",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Finish overdue reviews before adding new goals.",
+        "fa": "قبل از افزودن هدف جدید، مرورهای عقب‌افتاده را تمام کن."
+      },
+      {
+        "en": "The library reminded me about an overdue book.",
+        "fa": "کتابخانه کتاب دیرکرددار را یادآوری کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0175",
+    "word": "override",
+    "meaning_fa": "نادیده گرفتن، جایگزین کردن",
+    "phonetic": "/ˌoʊvərˈraɪd/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Updates must never override user learning notes.",
+        "fa": "به‌روزرسانی‌ها هرگز نباید یادداشت‌های کاربر را پاک کنند."
+      },
+      {
+        "en": "You can override the suggested starting level.",
+        "fa": "می‌توانی سطح پیشنهادی را دستی تغییر بدهی."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0176",
+    "word": "perceive",
+    "meaning_fa": "درک کردن، احساس کردن",
+    "phonetic": "/pərˈsiːv/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "How we perceive progress affects motivation.",
+        "fa": "نوع نگاه ما به پیشرفت روی انگیزه اثر می‌گذارد."
+      },
+      {
+        "en": "Listeners perceive slow audio more clearly.",
+        "fa": "شنوندگان صدای آهسته را واضح‌تر درک می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0177",
+    "word": "permanent",
+    "meaning_fa": "دائمی، همیشگی",
+    "phonetic": "/ˈpɜːrmənənt/",
+    "pos_fa": "صفت",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Practice turns short memory into permanent recall.",
+        "fa": "تمرین حافظه کوتاه را به یادآوری پایدار تبدیل می‌کند."
+      },
+      {
+        "en": "They found a permanent home near the park.",
+        "fa": "آن‌ها خانه دائمی‌ای نزدیک پارک پیدا کردند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0178",
+    "word": "plausible",
+    "meaning_fa": "باورپذیر، منطقی، معقول",
+    "phonetic": "/ˈplɔːzəbəl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Good quiz distractors look plausible yet distinct.",
+        "fa": "گزینه‌های انحرافی خوب باید منطقی و متمایز باشند."
+      },
+      {
+        "en": "That sounds like a plausible explanation.",
+        "fa": "این توضیح معقولی به نظر می‌رسد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0179",
+    "word": "postpone",
+    "meaning_fa": "به تعویق انداختن",
+    "phonetic": "/poʊstˈpoʊn/",
+    "pos_fa": "فعل",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Tap Later to postpone a reminder briefly.",
+        "fa": "برای به تعویق انداختن یادآور روی بعداً بزن."
+      },
+      {
+        "en": "Rain forced us to postpone the outdoor picnic.",
+        "fa": "باران ما را مجبور کرد پیک‌نیک را به تعویق بیندازیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0180",
+    "word": "preserve",
+    "meaning_fa": "حفظ کردن، نگهداری کردن",
+    "phonetic": "/prɪˈzɜːrv/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Backup restores always preserve bundled words.",
+        "fa": "بازیابی پشتیبان همیشه واژه‌های داخلی را حفظ می‌کند."
+      },
+      {
+        "en": "Old libraries preserve priceless manuscripts.",
+        "fa": "کتابخانه‌های کهن نسخه‌های ارزشمندی را حفظ می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0181",
+    "word": "prevent",
+    "meaning_fa": "جلوگیری کردن، پیشگیری کردن",
+    "phonetic": "/prɪˈvent/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Unique IDs prevent duplicate database rows.",
+        "fa": "شناسه‌های یکتا از رکوردهای تکراری جلوگیری می‌کنند."
+      },
+      {
+        "en": "Proper spacing prevents crowded cards.",
+        "fa": "فاصله‌گذاری درست از شلوغی کارت‌ها جلوگیری می‌کند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0182",
+    "word": "previous",
+    "meaning_fa": "قبلی، پیشین",
+    "phonetic": "/ˈpriːviəs/",
+    "pos_fa": "صفت",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Undo restores the exact previous state.",
+        "fa": "واگرد دقیقاً وضعیت قبلی را برمی‌گرداند."
+      },
+      {
+        "en": "Review your previous week inside Statistics.",
+        "fa": "هفته گذشته‌ات را در بخش آمار ببین."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0183",
+    "word": "primary",
+    "meaning_fa": "اصلی، نخستین",
+    "phonetic": "/ˈpraɪmeri/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Asia/Tehran is the app's primary timezone.",
+        "fa": "منطقه زمانی اصلی برنامه تهران است."
+      },
+      {
+        "en": "Persian is our primary interface language.",
+        "fa": "فارسی زبان اصلی رابط کاربری ما است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0184",
+    "word": "prompt",
+    "meaning_fa": "به‌موقع، فوری، یادآوری کردن",
+    "phonetic": "/prɑːmpt/",
+    "pos_fa": "صفت / فعل",
+    "examples": [
+      {
+        "en": "Prompt feedback strengthens quick recall.",
+        "fa": "بازخورد فوری یادآوری سریع را تقویت می‌کند."
+      },
+      {
+        "en": "Thanks for your prompt and clear reply.",
+        "fa": "ممنون از پاسخ سریع و شفاف تو."
+      }
+    ],
+    "level": "B2",
+    "category": "abstract"
+  },
+  {
+    "id": "b2_0185",
+    "word": "rapid",
+    "meaning_fa": "سریع، تند",
+    "phonetic": "/ˈræpɪd/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Enjoy rapid offline search in both languages.",
+        "fa": "از جست‌وجوی سریع آفلاین در هر دو زبان لذت ببر."
+      },
+      {
+        "en": "She noticed rapid improvement in listening.",
+        "fa": "او پیشرفت سریعی در شنیداری مشاهده کرد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0186",
+    "word": "recover",
+    "meaning_fa": "بازیابی کردن، بهبود یافتن",
+    "phonetic": "/rɪˈkʌvər/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Reminders recover automatically after device reboot.",
+        "fa": "یادآورها پس از راه‌اندازی مجدد خودکار بازیابی می‌شوند."
+      },
+      {
+        "en": "He recovered quickly with warm soup and rest.",
+        "fa": "او با سوپ گرم و استراحت سریع بهبود یافت."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0187",
+    "word": "refine",
+    "meaning_fa": "پالایش کردن، بهبود بخشیدن",
+    "phonetic": "/rɪˈfaɪn/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Refine your pronunciation with slow playback.",
+        "fa": "تلفظت را با پخش آهسته دقیق‌تر کن."
+      },
+      {
+        "en": "We refined every example sentence carefully.",
+        "fa": "هر جمله نمونه را با دقت اصلاح کردیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0188",
+    "word": "reinforce",
+    "meaning_fa": "تقویت کردن، محکم کردن",
+    "phonetic": "/ˌriːɪnˈfɔːrs/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Spelling quizzes reinforce exact letter memory.",
+        "fa": "آزمون املا حافظه دقیق نوشتاری را تقویت می‌کند."
+      },
+      {
+        "en": "Examples reinforce meaning better than lists.",
+        "fa": "مثال‌ها معنی را بهتر از فهرست‌های ساده تثبیت می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0189",
+    "word": "restore",
+    "meaning_fa": "بازگردانی کردن، بازیابی",
+    "phonetic": "/rɪˈstɔːr/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Restore your progress cleanly from a JSON file.",
+        "fa": "پیشرفتت را به‌تمیزی از فایل JSON بازگردانی کن."
+      },
+      {
+        "en": "Morning sunlight helps restore good mood.",
+        "fa": "نور خورشید صبح حال خوب را برمی‌گرداند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0190",
+    "word": "restrict",
+    "meaning_fa": "محدود کردن",
+    "phonetic": "/rɪˈstrɪkt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Some phones restrict alarms to save battery.",
+        "fa": "برخی گوشی‌ها آلارم‌ها را برای ذخیره باتری محدود می‌کنند."
+      },
+      {
+        "en": "We restrict notifications to active hours only.",
+        "fa": "اعلان‌ها را فقط به ساعت‌های فعال محدود می‌کنیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0191",
+    "word": "reschedule",
+    "meaning_fa": "زمان‌بندی مجدد کردن",
+    "phonetic": "/ˌriːˈskedʒuːl/",
+    "pos_fa": "فعل",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Reschedule reminders automatically after time changes.",
+        "fa": "پس از تغییر ساعت یادآورها را خودکار تنظیم مجدد کن."
+      },
+      {
+        "en": "Let's reschedule our call for Thursday.",
+        "fa": "بیایید تماسمان را به پنج‌شنبه موکول کنیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0192",
+    "word": "revert",
+    "meaning_fa": "بازگشت به حالت قبل",
+    "phonetic": "/rɪˈvɜːrt/",
+    "pos_fa": "فعل",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Wrong answers revert the word to pending.",
+        "fa": "پاسخ نادرست واژه را به حالت در انتظار برمی‌گرداند."
+      },
+      {
+        "en": "Tap Cancel to revert your draft edits.",
+        "fa": "برای بازگشت به حالت قبل روی انصراف بزن."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0193",
+    "word": "stable",
+    "meaning_fa": "پایدار، باثبات",
+    "phonetic": "/ˈsteɪbəl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Stable vocabulary IDs keep progress forever.",
+        "fa": "شناسه‌های پایدار واژگان پیشرفت را همیشه نگه می‌دارند."
+      },
+      {
+        "en": "A stable pace feels calm and rewarding.",
+        "fa": "سرعت باثبات آرامش‌بخش و رضایت‌بخش است."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0194",
+    "word": "subtle",
+    "meaning_fa": "ظریف، نامحسوس",
+    "phonetic": "/ˈsʌtəl/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Subtle motion makes screens feel responsive.",
+        "fa": "حرکت ظریف باعث پویایی صفحات می‌شود."
+      },
+      {
+        "en": "Notice the subtle vowel shift in pronunciation.",
+        "fa": "به تغییر ظریف مصوت در تلفظ دقت کن."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0195",
+    "word": "suspend",
+    "meaning_fa": "معلق کردن، متوقف کردن",
+    "phonetic": "/səˈspend/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Suspend words you want to pause temporarily.",
+        "fa": "واژه‌هایی را که می‌خواهی موقتاً متوقف کنی معلق کن."
+      },
+      {
+        "en": "Suspended words do not trigger alerts.",
+        "fa": "واژه‌های معلق یادآور ارسال نمی‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0196",
+    "word": "synchronize",
+    "meaning_fa": "همگام‌سازی کردن",
+    "phonetic": "/ˈsɪŋkrənaɪz/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Synchronize widget content after every database change.",
+        "fa": "پس از هر تغییر دیتابیس ویجت را همگام‌سازی کن."
+      },
+      {
+        "en": "We synchronized our clocks before departure.",
+        "fa": "قبل از حرکت ساعت‌هایمان را هماهنگ کردیم."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0197",
+    "word": "transparent",
+    "meaning_fa": "شفاف، واضح",
+    "phonetic": "/trænsˈpærənt/",
+    "pos_fa": "صفت",
+    "category": "abstract",
+    "examples": [
+      {
+        "en": "Be transparent about offline voice limits.",
+        "fa": "درباره محدودیت‌های صدای آفلاین شفاف باش."
+      },
+      {
+        "en": "Clean privacy notices build transparent trust.",
+        "fa": "بیانیه حریم خصوصی شفاف اعتماد می‌سازد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0198",
+    "word": "trigger",
+    "meaning_fa": "راه‌اندازی کردن، فعال کردن",
+    "phonetic": "/ˈtrɪɡər/",
+    "pos_fa": "فعل / اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Clock changes trigger schedule validation automatically.",
+        "fa": "تغییر ساعت خودکار اعتبارسنجی زمان‌بندی را فعال می‌کند."
+      },
+      {
+        "en": "Each alert triggers only one word.",
+        "fa": "هر اعلان فقط یک واژه را نمایش می‌دهد."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0199",
+    "word": "verify",
+    "meaning_fa": "بررسی و تأیید کردن",
+    "phonetic": "/ˈverɪfaɪ/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Verify voice availability before speaking.",
+        "fa": "قبل از پخش تلفظ در دسترس بودن صدا را بررسی کن."
+      },
+      {
+        "en": "Tests verify every single state transition.",
+        "fa": "آزمون‌ها تمام تغییر وضعیت‌ها را بررسی می‌کنند."
+      }
+    ],
+    "level": "B2"
+  },
+  {
+    "id": "b2_0200",
+    "word": "vital",
+    "meaning_fa": "حیاتی، بسیار ضروری",
+    "phonetic": "/ˈvaɪtəl/",
+    "pos_fa": "صفت",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Offline reliability is vital for daily learners.",
+        "fa": "پایداری آفلاین برای فراگیران روزانه حیاتی است."
+      },
+      {
+        "en": "Water and sleep are vital for concentration.",
+        "fa": "آب و خواب برای تمرکز ضروری هستند."
+      }
+    ],
+    "level": "B2"
+  }
+]

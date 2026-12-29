@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "b1_0001",
+    "word": "deadline",
+    "meaning_fa": "مهلت نهایی، ضرب‌الاجل",
+    "phonetic": "/ˈdedlaɪn/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "The deadline for the report is Friday.",
+        "fa": "مهلت نهایی گزارش روز جمعه است."
+      },
+      {
+        "en": "We worked hard to meet the tight deadline.",
+        "fa": "برای رسیدن به ضرب‌الاجل فشرده سخت کار کردیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0002",
+    "word": "salary",
+    "meaning_fa": "حقوق، دستمزد ماهانه",
+    "phonetic": "/ˈsæləri/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "His new job offers a higher salary.",
+        "fa": "شغل جدید او حقوق بالاتری ارائه می‌دهد."
+      },
+      {
+        "en": "Salary is paid on the last day of each month.",
+        "fa": "حقوق در آخرین روز هر ماه پرداخت می‌شود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0003",
+    "word": "career",
+    "meaning_fa": "مسیر شغلی، حرفه",
+    "phonetic": "/kəˈrɪr/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "She built a successful career in medicine.",
+        "fa": "او حرفه موفقی در پزشکی ساخت."
+      },
+      {
+        "en": "Learning languages boosts your career.",
+        "fa": "یادگیری زبان‌ها مسیر شغلی‌ات را تقویت می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0004",
+    "word": "interview",
+    "meaning_fa": "مصاحبه",
+    "phonetic": "/ˈɪntərvjuː/",
+    "pos_fa": "اسم / فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "He prepared well for the job interview.",
+        "fa": "او برای مصاحبه شغلی خوب آماده شد."
+      },
+      {
+        "en": "The journalist interviewed the famous author.",
+        "fa": "روزنامه‌نگار با نویسنده مشهور مصاحبه کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0005",
+    "word": "schedule",
+    "meaning_fa": "برنامه زمانی، جدول",
+    "phonetic": "/ˈskedʒuːl/",
+    "pos_fa": "اسم / فعل",
+    "category": "time",
+    "examples": [
+      {
+        "en": "I check my daily schedule every morning.",
+        "fa": "هر صبح برنامه روزانه‌ام را بررسی می‌کنم."
+      },
+      {
+        "en": "Let's schedule a call for tomorrow.",
+        "fa": "بیایید یک تماس برای فردا برنامه‌ریزی کنیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0006",
+    "word": "device",
+    "meaning_fa": "دستگاه، وسیله",
+    "phonetic": "/dɪˈvaɪs/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "This app works offline on any device.",
+        "fa": "این برنامه روی هر دستگاهی آفلاین کار می‌کند."
+      },
+      {
+        "en": "Charge your device before the long trip.",
+        "fa": "قبل از سفر طولانی دستگاهت را شارژ کن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0007",
+    "word": "network",
+    "meaning_fa": "شبکه",
+    "phonetic": "/ˈnetwɜːrk/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "The subway network covers the whole city.",
+        "fa": "شبکه مترو تمام شهر را پوشش می‌دهد."
+      },
+      {
+        "en": "Build a helpful professional network.",
+        "fa": "یک شبکه حرفه‌ای مفید بساز."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0008",
+    "word": "update",
+    "meaning_fa": "به‌روزرسانی، آپدیت",
+    "phonetic": "/ʌpˈdeɪt/",
+    "pos_fa": "فعل / اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Please update the app for new features.",
+        "fa": "لطفاً برنامه را برای امکانات جدید به‌روزرسانی کن."
+      },
+      {
+        "en": "Give me a quick update after lunch.",
+        "fa": "بعد از ناهار یک گزارش کوتاه به من بده."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0009",
+    "word": "energy",
+    "meaning_fa": "انرژی، توان",
+    "phonetic": "/ˈenərdʒi/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "I have more energy in the early morning.",
+        "fa": "صبح زود انرژی بیشتری دارم."
+      },
+      {
+        "en": "Solar panels produce clean energy.",
+        "fa": "پنل‌های خورشیدی انرژی پاک تولید می‌کنند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0010",
+    "word": "habit",
+    "meaning_fa": "عادت",
+    "phonetic": "/ˈhæbɪt/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Reading daily is a wonderful habit.",
+        "fa": "مطالعه روزانه عادت فوق‌العاده‌ای است."
+      },
+      {
+        "en": "It takes patience to break a bad habit.",
+        "fa": "ترک کردن یک عادت بد به صبر نیاز دارد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0011",
+    "word": "breath",
+    "meaning_fa": "نفس، دم",
+    "phonetic": "/breθ/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Take a deep breath before speaking.",
+        "fa": "قبل از صحبت کردن یک نفس عمیق بکش."
+      },
+      {
+        "en": "The view took my breath away.",
+        "fa": "منظره نفسم را بند آورد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0012",
+    "word": "fever",
+    "meaning_fa": "تب",
+    "phonetic": "/ˈfiːvər/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "The child stayed home with a mild fever.",
+        "fa": "کودک با تب خفیف در خانه ماند."
+      },
+      {
+        "en": "Drink warm soup to recover from a fever.",
+        "fa": "برای بهبود تب سوپ گرم بخور."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0013",
+    "word": "valley",
+    "meaning_fa": "دره",
+    "phonetic": "/ˈvæli/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "A green village sits inside the quiet valley.",
+        "fa": "روستایی سرسبز داخل دره آرام قرار دارد."
+      },
+      {
+        "en": "Mist drifted slowly across the valley.",
+        "fa": "مه به‌آرامی در سراسر دره پخش شد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0014",
+    "word": "climate",
+    "meaning_fa": "اقلیم، آب‌وهوای منطقه",
+    "phonetic": "/ˈklaɪmət/",
+    "pos_fa": "اسم",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "Shiraz has a pleasant climate in spring.",
+        "fa": "شیراز در بهار آب‌وهوای دلپذیری دارد."
+      },
+      {
+        "en": "Scientists study global climate change.",
+        "fa": "دانشمندان تغییرات اقلیمی جهان را مطالعه می‌کنند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0015",
+    "word": "recycle",
+    "meaning_fa": "بازیافت کردن",
+    "phonetic": "/riːˈsaɪkəl/",
+    "pos_fa": "فعل",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Separate plastic and paper to recycle them.",
+        "fa": "پلاستیک و کاغذ را برای بازیافت جدا کن."
+      },
+      {
+        "en": "Our school recycles empty glass bottles.",
+        "fa": "مدرسه ما بطری‌های شیشه‌ای خالی را بازیافت می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0016",
+    "word": "opinion",
+    "meaning_fa": "نظر، عقیده",
+    "phonetic": "/əˈpɪnjən/",
+    "pos_fa": "اسم",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "In my opinion, consistency beats speed.",
+        "fa": "به نظر من، استمرار از سرعت مهم‌تر است."
+      },
+      {
+        "en": "Respect others even when opinions differ.",
+        "fa": "حتی وقتی نظرها متفاوت است به دیگران احترام بگذار."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0017",
+    "word": "solution",
+    "meaning_fa": "راه‌حل",
+    "phonetic": "/səˈluːʃən/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We found a simple solution to the bug.",
+        "fa": "راه‌حل ساده‌ای برای اشکال پیدا کردیم."
+      },
+      {
+        "en": "Teamwork often brings faster solutions.",
+        "fa": "کار تیمی اغلب راه‌حل‌های سریع‌تری می‌آورد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0018",
+    "word": "success",
+    "meaning_fa": "موفقیت، کامیابی",
+    "phonetic": "/səkˈses/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Discipline is the key to long-term success.",
+        "fa": "نظم کلید موفقیت بلندمدت است."
+      },
+      {
+        "en": "We celebrated the team's big success.",
+        "fa": "موفقیت بزرگ تیم را جشن گرفتیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0019",
+    "word": "effort",
+    "meaning_fa": "تلاش، کوشش",
+    "phonetic": "/ˈefərt/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Thank you for your extra effort today.",
+        "fa": "ممنون از تلاش اضافه امروزت."
+      },
+      {
+        "en": "Learning a language takes daily effort.",
+        "fa": "یادگیری زبان نیازمند تلاش روزانه است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0020",
+    "word": "memory",
+    "meaning_fa": "حافظه، خاطره",
+    "phonetic": "/ˈmeməri/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Spaced repetition strengthens memory.",
+        "fa": "تکرار فاصله‌دار حافظه را تقویت می‌کند."
+      },
+      {
+        "en": "That trip is my happiest childhood memory.",
+        "fa": "آن سفر شادترین خاطره کودکی من است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0021",
+    "word": "celebrate",
+    "meaning_fa": "جشن گرفتن",
+    "phonetic": "/ˈseləbreɪt/",
+    "pos_fa": "فعل",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Let's celebrate finishing this course!",
+        "fa": "بیایید پایان این دوره را جشن بگیریم!"
+      },
+      {
+        "en": "Families celebrate Yalda Night together.",
+        "fa": "خانواده‌ها شب یلدا را با هم جشن می‌گیرند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0022",
+    "word": "explore",
+    "meaning_fa": "کاوش کردن، گشت‌وگذار کردن",
+    "phonetic": "/ɪkˈsplɔːr/",
+    "pos_fa": "فعل",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "We spent Saturday exploring the old town.",
+        "fa": "شنبه را صرف گشتن در بافت قدیمی شهر کردیم."
+      },
+      {
+        "en": "Explore new topics inside the word list.",
+        "fa": "موضوعات جدید را در واژه‌نامه کاوش کن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0023",
+    "word": "discover",
+    "meaning_fa": "کشف کردن، پی بردن",
+    "phonetic": "/dɪˈskʌvər/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We discovered a hidden tea house nearby.",
+        "fa": "یک چایخانه دنج نزدیک آن‌جا کشف کردیم."
+      },
+      {
+        "en": "Scientists discovered a new plant species.",
+        "fa": "دانشمندان گونه گیاهی جدیدی کشف کردند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0024",
+    "word": "create",
+    "meaning_fa": "ایجاد کردن، آفریدن",
+    "phonetic": "/kriˈeɪt/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Create your own flashcards for tough terms.",
+        "fa": "برای واژه‌های دشوار فلش‌کارت بساز."
+      },
+      {
+        "en": "Artists create beauty from simple tools.",
+        "fa": "هنرمندان با ابزار ساده زیبایی می‌آفرینند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0025",
+    "word": "design",
+    "meaning_fa": "طراحی کردن، طرح",
+    "phonetic": "/dɪˈzaɪn/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "She designed a clean poster for the event.",
+        "fa": "او پوستر تمیزی برای رویداد طراحی کرد."
+      },
+      {
+        "en": "Good design feels simple and intuitive.",
+        "fa": "طراحی خوب ساده و شهودی به نظر می‌رسد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0026",
+    "word": "compare",
+    "meaning_fa": "مقایسه کردن",
+    "phonetic": "/kəmˈper/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Compare both meanings in context.",
+        "fa": "هر دو معنی را در متن مقایسه کن."
+      },
+      {
+        "en": "Don't compare your pace to anyone else.",
+        "fa": "سرعت خودت را با هیچ‌کس دیگری مقایسه نکن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0027",
+    "word": "connect",
+    "meaning_fa": "متصل کردن، ارتباط دادن",
+    "phonetic": "/kəˈnekt/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Connect new words to personal memories.",
+        "fa": "واژه‌های جدید را به خاطرات شخصی‌ات وصل کن."
+      },
+      {
+        "en": "The tunnel connects two busy districts.",
+        "fa": "تونل دو منطقه شلوغ را به هم وصل می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0028",
+    "word": "protect",
+    "meaning_fa": "محافظت کردن",
+    "phonetic": "/prəˈtekt/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Sunglasses protect your eyes from glare.",
+        "fa": "عینک آفتابی از چشم‌ها در برابر نور شدید محافظت می‌کند."
+      },
+      {
+        "en": "Wear sunscreen to protect your skin.",
+        "fa": "برای محافظت از پوستت ضدآفتاب بزن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0029",
+    "word": "support",
+    "meaning_fa": "حمایت کردن، پشتیبانی",
+    "phonetic": "/səˈpɔːrt/",
+    "pos_fa": "فعل / اسم",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Good friends support each other in hard times.",
+        "fa": "دوستان خوب در سختی‌ها از هم حمایت می‌کنند."
+      },
+      {
+        "en": "The app supports light and dark themes.",
+        "fa": "برنامه از تم روشن و تاریک پشتیبانی می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0030",
+    "word": "trust",
+    "meaning_fa": "اعتماد کردن، اعتماد",
+    "phonetic": "/trʌst/",
+    "pos_fa": "فعل / اسم",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Trust the process and keep going.",
+        "fa": "به مسیر اعتماد کن و ادامه بده."
+      },
+      {
+        "en": "Honesty builds lasting trust.",
+        "fa": "صداقت اعتماد پایدار می‌سازد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0031",
+    "word": "refuse",
+    "meaning_fa": "رد کردن، نپذیرفتن",
+    "phonetic": "/rɪˈfjuːz/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "He politely refused the extra dessert.",
+        "fa": "او مؤدبانه دسر اضافه را رد کرد."
+      },
+      {
+        "en": "She refused to give up after failing once.",
+        "fa": "او بعد از یک شکست حاضر نشد تسلیم شود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0032",
+    "word": "accept",
+    "meaning_fa": "پذیرفتن، قبول کردن",
+    "phonetic": "/əkˈsept/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "She gladly accepted the job offer.",
+        "fa": "او با خوشحالی پیشنهاد شغلی را پذیرفت."
+      },
+      {
+        "en": "Accept feedback calmly to grow faster.",
+        "fa": "برای رشد سریع‌تر بازخوردها را با آرامش بپذیر."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0033",
+    "word": "allow",
+    "meaning_fa": "اجازه دادن",
+    "phonetic": "/əˈlaʊ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Please allow notifications for daily reminders.",
+        "fa": "لطفاً برای یادآوری‌های روزانه اعلان‌ها را مجاز کنید."
+      },
+      {
+        "en": "Pets are not allowed inside this museum.",
+        "fa": "ورود حیوانات خانگی به این موزه مجاز نیست."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0034",
+    "word": "avoid",
+    "meaning_fa": "پرهیز کردن، اجتناب کردن",
+    "phonetic": "/əˈvɔɪd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Avoid heavy meals late at night.",
+        "fa": "از خوردن غذاهای سنگین آخر شب پرهیز کن."
+      },
+      {
+        "en": "He left early to avoid rush hour.",
+        "fa": "او زود حرکت کرد تا به ترافیک نخورد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0035",
+    "word": "belong",
+    "meaning_fa": "تعلق داشتن",
+    "phonetic": "/bɪˈlɔːŋ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Does this red scarf belong to you?",
+        "fa": "آیا این شال قرمز مال تو است؟"
+      },
+      {
+        "en": "Everyone wants to feel they belong.",
+        "fa": "همه دوست دارند احساس تعلق داشته باشند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0036",
+    "word": "continue",
+    "meaning_fa": "ادامه دادن",
+    "phonetic": "/kənˈtɪnjuː/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Continue reading after the short break.",
+        "fa": "بعد از استراحت کوتاه به خواندن ادامه بده."
+      },
+      {
+        "en": "The rain continued until midnight.",
+        "fa": "باران تا نیمه‌شب ادامه داشت."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0037",
+    "word": "expect",
+    "meaning_fa": "انتظار داشتن، توقع داشتن",
+    "phonetic": "/ɪkˈspekt/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We expect cool weather later this week.",
+        "fa": "انتظار داریم اواخر این هفته هوا خنک شود."
+      },
+      {
+        "en": "I didn't expect to see you here!",
+        "fa": "انتظار نداشتم تو را این‌جا ببینم!"
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0038",
+    "word": "include",
+    "meaning_fa": "شامل شدن، در بر گرفتن",
+    "phonetic": "/ɪnˈkluːd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Each card includes two bilingual examples.",
+        "fa": "هر کارت شامل دو مثال دوزبانه است."
+      },
+      {
+        "en": "Does the tour include lunch?",
+        "fa": "آیا تور شامل ناهار هم می‌شود؟"
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0039",
+    "word": "notice",
+    "meaning_fa": "متوجه شدن، توجه کردن",
+    "phonetic": "/ˈnoʊtɪs/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Did you notice the new sign outside?",
+        "fa": "متوجه تابلوی جدید بیرون شدی؟"
+      },
+      {
+        "en": "She noticed a big boost in her reading.",
+        "fa": "او متوجه پیشرفت زیادی در خواندنش شد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0040",
+    "word": "offer",
+    "meaning_fa": "پیشنهاد دادن، عرضه کردن",
+    "phonetic": "/ˈɔːfər/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "They offered us fresh tea on arrival.",
+        "fa": "به محض رسیدن به ما چای تازه تعارف کردند."
+      },
+      {
+        "en": "That was a generous offer to help.",
+        "fa": "آن پیشنهاد کمک بسیار سخاوتمندانه‌ای بود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0041",
+    "word": "prefer",
+    "meaning_fa": "ترجیح دادن",
+    "phonetic": "/prɪˈfɜːr/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Do you prefer dark mode or light mode?",
+        "fa": "تم تاریک را ترجیح می‌دهی یا تم روشن را؟"
+      },
+      {
+        "en": "I prefer tea over coffee at night.",
+        "fa": "شب‌ها چای را به قهوه ترجیح می‌دهم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0042",
+    "word": "provide",
+    "meaning_fa": "فراهم کردن، ارائه دادن",
+    "phonetic": "/prəˈvaɪd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The app provides clear phonetic guides.",
+        "fa": "برنامه راهنمای تلفظ واضحی ارائه می‌دهد."
+      },
+      {
+        "en": "Trees provide cool shade in summer.",
+        "fa": "درختان در تابستان سایه خنک فراهم می‌کنند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0043",
+    "word": "reach",
+    "meaning_fa": "رسیدن به، دست یافتن",
+    "phonetic": "/riːtʃ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Reach your daily target before bedtime.",
+        "fa": "قبل از خواب به هدف روزانه‌ات برس."
+      },
+      {
+        "en": "We reached the summit just before noon.",
+        "fa": "کمی قبل از ظهر به قله رسیدیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0044",
+    "word": "reduce",
+    "meaning_fa": "کاهش دادن، کم کردن",
+    "phonetic": "/rɪˈduːs/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Short breaks reduce eye strain.",
+        "fa": "استراحت‌های کوتاه خستگی چشم را کاهش می‌دهند."
+      },
+      {
+        "en": "We should reduce single-use plastic.",
+        "fa": "باید مصرف پلاستیک یک‌بارمصرف را کاهش دهیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0045",
+    "word": "solve",
+    "meaning_fa": "حل کردن",
+    "phonetic": "/sɑːlv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Together we solved the puzzle quickly.",
+        "fa": "با هم معما را سریع حل کردیم."
+      },
+      {
+        "en": "Calm thinking helps solve tough issues.",
+        "fa": "تفکر آرام به حل مسائل دشوار کمک می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0046",
+    "word": "achieve",
+    "meaning_fa": "به دست آوردن، دست یافتن",
+    "phonetic": "/əˈtʃiːv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "You can achieve fluency step by step.",
+        "fa": "می‌توانی گام به گام به تسلط برسی."
+      },
+      {
+        "en": "She worked hard to achieve her dream.",
+        "fa": "او برای رسیدن به رؤیایش سخت تلاش کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0047",
+    "word": "announce",
+    "meaning_fa": "اعلام کردن",
+    "phonetic": "/əˈnaʊns/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "They will announce the winner tonight.",
+        "fa": "برنده را امشب اعلام خواهند کرد."
+      },
+      {
+        "en": "The captain announced a slight delay.",
+        "fa": "کاپیتان تأخیر کوتاهی را اعلام کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0048",
+    "word": "argue",
+    "meaning_fa": "بحث کردن، استدلال کردن",
+    "phonetic": "/ˈɑːrɡjuː/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Try to listen instead of arguing.",
+        "fa": "به‌جای بحث کردن سعی کن گوش بدهی."
+      },
+      {
+        "en": "Experts argue that sleep aids memory.",
+        "fa": "کارشناسان استدلال می‌کنند خواب به حافظه کمک می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0049",
+    "word": "arrange",
+    "meaning_fa": "مرتب کردن، هماهنگ کردن",
+    "phonetic": "/əˈreɪndʒ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Let's arrange a meeting next Tuesday.",
+        "fa": "بیایید برای سه‌شنبه آینده جلسه‌ای هماهنگ کنیم."
+      },
+      {
+        "en": "She arranged the books by color.",
+        "fa": "او کتاب‌ها را بر اساس رنگ چید."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0050",
+    "word": "attention",
+    "meaning_fa": "توجه، دقت",
+    "phonetic": "/əˈtenʃən/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Pay attention to the word's stress.",
+        "fa": "به تکیه صدای واژه توجه کن."
+      },
+      {
+        "en": "Thank you for your kind attention.",
+        "fa": "از توجه مهربانانه شما سپاسگزارم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0051",
+    "word": "attitude",
+    "meaning_fa": "نگرش، طرز فکر",
+    "phonetic": "/ˈætɪtuːd/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "A positive attitude makes learning fun.",
+        "fa": "نگرش مثبت یادگیری را لذت‌بخش می‌کند."
+      },
+      {
+        "en": "Her calm attitude reassured everyone.",
+        "fa": "برخورد آرام او به همه اطمینان داد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0052",
+    "word": "balance",
+    "meaning_fa": "تعادل، توازن",
+    "phonetic": "/ˈbæləns/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Keep a healthy balance between work and rest.",
+        "fa": "بین کار و استراحت تعادل سالمی نگه دار."
+      },
+      {
+        "en": "He balanced the books on his palm.",
+        "fa": "او کتاب‌ها را روی کف دستش متعادل کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0053",
+    "word": "benefit",
+    "meaning_fa": "فایده، سود، مزیت",
+    "phonetic": "/ˈbenəfɪt/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Daily reading brings lasting benefits.",
+        "fa": "مطالعه روزانه فواید ماندگاری دارد."
+      },
+      {
+        "en": "All students benefit from audio examples.",
+        "fa": "همه دانش‌آموزان از مثال‌های صوتی سود می‌برند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0054",
+    "word": "challenge",
+    "meaning_fa": "چالش",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Join the thirty-day vocabulary challenge.",
+        "fa": "به چالش سی‌روزه واژگان بپیوند."
+      },
+      {
+        "en": "Moving abroad was a big challenge.",
+        "fa": "مهاجرت چالش بزرگی بود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0055",
+    "word": "common",
+    "meaning_fa": "رایج، متداول، مشترک",
+    "phonetic": "/ˈkɑːmən/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "These are the most common daily words.",
+        "fa": "این‌ها رایج‌ترین واژه‌های روزمره هستند."
+      },
+      {
+        "en": "We share a common love for cinema.",
+        "fa": "علاقه مشترکی به سینما داریم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0056",
+    "word": "communicate",
+    "meaning_fa": "ارتباط برقرار کردن",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Clear words help us communicate better.",
+        "fa": "کلمات واضح به ارتباط بهتر ما کمک می‌کنند."
+      },
+      {
+        "en": "They communicate via voice notes daily.",
+        "fa": "آن‌ها هر روز با پیام صوتی ارتباط می‌گیرند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0057",
+    "word": "community",
+    "meaning_fa": "جامعه، اجتماع محلی",
+    "phonetic": "/kəˈmjuːnəti/",
+    "pos_fa": "اسم",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Our neighborhood has a warm community.",
+        "fa": "محله ما اجتماع گرمی دارد."
+      },
+      {
+        "en": "She volunteers at the community center.",
+        "fa": "او در مرکز محلی داوطلبانه کمک می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0058",
+    "word": "confident",
+    "meaning_fa": "با اعتمادبه‌نفس، مطمئن",
+    "phonetic": "/ˈkɑːnfɪdənt/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Practice helps you sound confident.",
+        "fa": "تمرین کمک می‌کند با اعتمادبه‌نفس صحبت کنی."
+      },
+      {
+        "en": "He felt confident before the presentation.",
+        "fa": "او قبل از ارائه احساس اطمینان داشت."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0059",
+    "word": "confirm",
+    "meaning_fa": "تأیید کردن",
+    "phonetic": "/kənˈfɜːrm/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Please confirm your seat by email.",
+        "fa": "لطفاً صندلی‌ات را با ایمیل تأیید کن."
+      },
+      {
+        "en": "The doctor confirmed she is recovering.",
+        "fa": "پزشک تأیید کرد که او در حال بهبودی است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0060",
+    "word": "consider",
+    "meaning_fa": "در نظر گرفتن، فکر کردن به",
+    "phonetic": "/kənˈsɪdər/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Consider all options before choosing.",
+        "fa": "قبل از انتخاب تمام گزینه‌ها را بررسی کن."
+      },
+      {
+        "en": "We consider him a reliable teammate.",
+        "fa": "ما او را هم‌تیمی قابل اعتمادی می‌دانیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0061",
+    "word": "contain",
+    "meaning_fa": "شامل بودن، در خود داشتن",
+    "phonetic": "/kənˈteɪn/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "This file contains one hundred entries.",
+        "fa": "این فایل شامل صد واژه است."
+      },
+      {
+        "en": "Fresh oranges contain vitamin C.",
+        "fa": "پرتقال تازه ویتامین C دارد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0062",
+    "word": "control",
+    "meaning_fa": "کنترل کردن، مهار",
+    "phonetic": "/kənˈtroʊl/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Learn to control your stress calmly.",
+        "fa": "یاد بگیر استرست را با آرامش کنترل کنی."
+      },
+      {
+        "en": "He lost control of the bicycle on ice.",
+        "fa": "او کنترل دوچرخه را روی یخ از دست داد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0063",
+    "word": "courage",
+    "meaning_fa": "شجاعت، جسارت",
+    "phonetic": "/ˈkɜːrɪdʒ/",
+    "pos_fa": "اسم",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "It takes courage to start something new.",
+        "fa": "شروع کردن یک کار جدید شجاعت می‌خواهد."
+      },
+      {
+        "en": "She spoke with quiet courage.",
+        "fa": "او با شجاعتی آرام سخن گفت."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0064",
+    "word": "curious",
+    "meaning_fa": "کنجکاو",
+    "phonetic": "/ˈkjʊriəs/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Curious learners ask great questions.",
+        "fa": "فراگیران کنجکاو سؤال‌های عالی می‌پرسند."
+      },
+      {
+        "en": "The kitten was curious about the box.",
+        "fa": "بچه‌گربه درباره جعبه کنجکاو بود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0065",
+    "word": "damage",
+    "meaning_fa": "آسیب، خسارت",
+    "phonetic": "/ˈdæmɪdʒ/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The storm caused minor damage to roofs.",
+        "fa": "طوفان خسارت جزئی به پشت‌بام‌ها زد."
+      },
+      {
+        "en": "Strong sunlight can damage old photos.",
+        "fa": "نور مستقیم خورشید به عکس‌های قدیمی آسیب می‌زند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0066",
+    "word": "depend",
+    "meaning_fa": "بستگی داشتن، وابسته بودن",
+    "phonetic": "/dɪˈpend/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Success depends on steady daily steps.",
+        "fa": "موفقیت به گام‌های روزانه مستمر بستگی دارد."
+      },
+      {
+        "en": "Plans depend on tomorrow's weather.",
+        "fa": "برنامه‌ها به هوای فردا بستگی دارند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0067",
+    "word": "detail",
+    "meaning_fa": "جزئیات",
+    "phonetic": "/dɪˈteɪl/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "She noticed every tiny detail of the room.",
+        "fa": "او متوجه تمام جزئیات ریز اتاق شد."
+      },
+      {
+        "en": "Tap any card to view full details.",
+        "fa": "برای دیدن جزئیات کامل روی هر کارت بزن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0068",
+    "word": "develop",
+    "meaning_fa": "توسعه دادن، پرورش دادن",
+    "phonetic": "/dɪˈveləp/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Develop a habit of five words a day.",
+        "fa": "عادت روزی پنج واژه را در خودت پرورش بده."
+      },
+      {
+        "en": "The city developed a clean metro line.",
+        "fa": "شهر یک خط متروی تمیز توسعه داد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0069",
+    "word": "difference",
+    "meaning_fa": "تفاوت، اختلاف",
+    "phonetic": "/ˈdɪfrəns/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Notice the difference between both tenses.",
+        "fa": "تفاوت بین هر دو زمان دستوری را ببین."
+      },
+      {
+        "en": "Even small progress makes a difference.",
+        "fa": "حتی پیشرفت کوچک هم تفاوت ایجاد می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0070",
+    "word": "direction",
+    "meaning_fa": "جهت، مسیر",
+    "phonetic": "/dəˈrekʃən/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Ask the guide for clear directions.",
+        "fa": "از راهنما مسیر دقیق را بپرس."
+      },
+      {
+        "en": "English text flows in left-to-right direction.",
+        "fa": "متن انگلیسی در جهت چپ‌به‌راست نمایش می‌یابد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0071",
+    "word": "discuss",
+    "meaning_fa": "بحث و گفت‌وگو کردن",
+    "phonetic": "/dɪˈskʌs/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Let's discuss the idea after lunch.",
+        "fa": "بیایید بعد از ناهار درباره ایده صحبت کنیم."
+      },
+      {
+        "en": "They discussed the book chapter by chapter.",
+        "fa": "آن‌ها کتاب را فصل‌به‌فصل بررسی کردند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0072",
+    "word": "distance",
+    "meaning_fa": "فاصله، مسافت",
+    "phonetic": "/ˈdɪstəns/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "The station is within walking distance.",
+        "fa": "ایستگاه در فاصله پیاده‌روی است."
+      },
+      {
+        "en": "Keep a safe distance while driving.",
+        "fa": "هنگام رانندگی فاصله ایمن را حفظ کن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0073",
+    "word": "education",
+    "meaning_fa": "آموزش، تحصیلات",
+    "phonetic": "/ˌedʒuˈkeɪʃən/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Education opens doors to new futures.",
+        "fa": "آموزش درها را به روی آینده‌های جدید می‌گشاید."
+      },
+      {
+        "en": "Free online education helps millions learn.",
+        "fa": "آموزش رایگان آنلاین به میلیون‌ها نفر کمک می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0074",
+    "word": "encourage",
+    "meaning_fa": "تشویق کردن، دلگرمی دادن",
+    "phonetic": "/ɪnˈkɜːrɪdʒ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Teachers encourage students to speak freely.",
+        "fa": "معلمان دانش‌آموزان را به صحبت آزاد تشویق می‌کنند."
+      },
+      {
+        "en": "Her kind words encouraged me to continue.",
+        "fa": "کلمات مهربان او من را به ادامه دادن دلگرم کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0075",
+    "word": "environment",
+    "meaning_fa": "محیط زیست، محیط",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "A calm environment helps deep concentration.",
+        "fa": "محیط آرام به تمرکز عمیق کمک می‌کند."
+      },
+      {
+        "en": "We must care for the natural environment.",
+        "fa": "باید از محیط زیست طبیعی مراقبت کنیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0076",
+    "word": "experience",
+    "meaning_fa": "تجربه، آزمودن",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Teaching abroad was an unforgettable experience.",
+        "fa": "تدریس در خارج تجربه فراموش‌نشدنی‌ای بود."
+      },
+      {
+        "en": "She has five years of design experience.",
+        "fa": "او پنج سال سابقه طراحی دارد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0077",
+    "word": "express",
+    "meaning_fa": "ابراز کردن، بیان کردن",
+    "phonetic": "/ɪkˈspres/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "More words help you express feelings clearly.",
+        "fa": "واژه‌های بیشتر به بیان واضح احساسات کمک می‌کنند."
+      },
+      {
+        "en": "He expressed deep gratitude to his mentor.",
+        "fa": "او قدردانی عمیقش را از راهنمایش ابراز کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0078",
+    "word": "familiar",
+    "meaning_fa": "آشنا",
+    "phonetic": "/fəˈmɪljər/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "That melody sounds very familiar to me.",
+        "fa": "آن ملودی برایم بسیار آشنا به نظر می‌رسد."
+      },
+      {
+        "en": "Soon these words will feel completely familiar.",
+        "fa": "به‌زودی این واژه‌ها برایت کاملاً آشنا خواهند شد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0079",
+    "word": "focus",
+    "meaning_fa": "تمرکز کردن، تمرکز",
+    "phonetic": "/ˈfoʊkəs/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Focus on five words instead of fifty.",
+        "fa": "به‌جای پنجاه واژه روی پنج واژه تمرکز کن."
+      },
+      {
+        "en": "Quiet mornings improve my focus.",
+        "fa": "صبح‌های آرام تمرکز من را بیشتر می‌کنند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0080",
+    "word": "forever",
+    "meaning_fa": "برای همیشه، جاودان",
+    "phonetic": "/fəˈrevər/",
+    "pos_fa": "قید",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Good memories stay with us forever.",
+        "fa": "خاطرات خوب برای همیشه با ما می‌مانند."
+      },
+      {
+        "en": "No difficult phase lasts forever.",
+        "fa": "هیچ دوره سختی تا ابد طول نمی‌کشد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0081",
+    "word": "freedom",
+    "meaning_fa": "آزادی",
+    "phonetic": "/ˈfriːdəm/",
+    "pos_fa": "اسم",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Offline study gives you total freedom.",
+        "fa": "مطالعه آفلاین آزادی کامل به تو می‌دهد."
+      },
+      {
+        "en": "Freedom of choice makes learning personal.",
+        "fa": "آزادی انتخاب یادگیری را شخصی‌سازی می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0082",
+    "word": "generous",
+    "meaning_fa": "سخاوتمند، بخشنده",
+    "phonetic": "/ˈdʒenərəs/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Thank you for your generous hospitality.",
+        "fa": "ممنون از مهمان‌نوازی سخاوتمندانه شما."
+      },
+      {
+        "en": "She is generous with both time and praise.",
+        "fa": "او هم در وقت و هم در تشویق بخشنده است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0083",
+    "word": "gentle",
+    "meaning_fa": "ملایم، مهربان، آرام",
+    "phonetic": "/ˈdʒentəl/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "A gentle breeze cooled the evening patio.",
+        "fa": "نسیم ملایمی عصر حیاط را خنک کرد."
+      },
+      {
+        "en": "Use gentle reminders instead of loud alarms.",
+        "fa": "به‌جای زنگ بلند از یادآورهای ملایم استفاده کن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0084",
+    "word": "grateful",
+    "meaning_fa": "سپاسگزار، قدردان",
+    "phonetic": "/ˈɡreɪtfəl/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "I am grateful for your steady support.",
+        "fa": "از حمایت مداوم تو سپاسگزارم."
+      },
+      {
+        "en": "Write three grateful thoughts every night.",
+        "fa": "هر شب سه چیز که قدردانش هستی بنویس."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0085",
+    "word": "honest",
+    "meaning_fa": "صادق، درستکار",
+    "phonetic": "/ˈɑːnɪst/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Give me your honest opinion about it.",
+        "fa": "نظر صادقانه‌ات را درباره آن به من بگو."
+      },
+      {
+        "en": "Honest friends help you grow wisely.",
+        "fa": "دوستان صادق به رشد عاقلانه تو کمک می‌کنند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0086",
+    "word": "imagine",
+    "meaning_fa": "تصور کردن، خیال کردن",
+    "phonetic": "/ɪˈmædʒɪn/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Imagine reading English books with ease.",
+        "fa": "تصور کن کتاب‌های انگلیسی را راحت بخوانی."
+      },
+      {
+        "en": "I can't imagine life without music.",
+        "fa": "زندگی بدون موسیقی را تصور نمی‌کنم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0087",
+    "word": "impossible",
+    "meaning_fa": "غیرممکن، ناممکن",
+    "phonetic": "/ɪmˈpɑːsəbəl/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Nothing feels impossible with small steps.",
+        "fa": "با گام‌های کوچک هیچ چیز غیرممکن نیست."
+      },
+      {
+        "en": "It was impossible to hear in the crowd.",
+        "fa": "در آن شلوغی شنیدن صدا غیرممکن بود."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0088",
+    "word": "increase",
+    "meaning_fa": "افزایش دادن، بیشتر شدن",
+    "phonetic": "/ɪnˈkriːs/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Increase your daily word goal when ready.",
+        "fa": "وقتی آماده بودی هدف روزانه را بیشتر کن."
+      },
+      {
+        "en": "Prices increased slightly this winter.",
+        "fa": "قیمت‌ها این زمستان کمی افزایش یافتند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0089",
+    "word": "independent",
+    "meaning_fa": "مستقل",
+    "phonetic": "/ˌɪndɪˈpendənt/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Become an independent reader in English.",
+        "fa": "به یک خواننده مستقل به زبان انگلیسی تبدیل شو."
+      },
+      {
+        "en": "She lives in an independent studio flat.",
+        "fa": "او در یک آپارتمان مستقل زندگی می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0090",
+    "word": "instead",
+    "meaning_fa": "به‌جای، در عوض",
+    "phonetic": "/ɪnˈsted/",
+    "pos_fa": "قید",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Let's walk instead of driving today.",
+        "fa": "بیایید امروز به‌جای رانندگی پیاده برویم."
+      },
+      {
+        "en": "Use short sessions instead of cramming.",
+        "fa": "به‌جای انباشته‌خوانی از جلسات کوتاه استفاده کن."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0091",
+    "word": "introduce",
+    "meaning_fa": "معرفی کردن",
+    "phonetic": "/ˌɪntrəˈduːs/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Let me introduce my cousin from Mashhad.",
+        "fa": "بگذار پسرعمویم از مشهد را معرفی کنم."
+      },
+      {
+        "en": "The app introduces five new words daily.",
+        "fa": "برنامه روزانه پنج واژه جدید معرفی می‌کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0092",
+    "word": "knowledge",
+    "meaning_fa": "دانش، آگاهی",
+    "phonetic": "/ˈnɑːlɪdʒ/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Share your knowledge generously with others.",
+        "fa": "دانش خودت را سخاوتمندانه به اشتراک بگذار."
+      },
+      {
+        "en": "Her knowledge of history is impressive.",
+        "fa": "دانش او درباره تاریخ تحسین‌برانگیز است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0093",
+    "word": "manage",
+    "meaning_fa": "مدیریت کردن، از عهده برآمدن",
+    "phonetic": "/ˈmænɪdʒ/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Manage your time wisely during exam week.",
+        "fa": "در هفته امتحانات زمانت را هوشمندانه مدیریت کن."
+      },
+      {
+        "en": "She managed to finish early today.",
+        "fa": "او امروز موفق شد زودتر تمام کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0094",
+    "word": "modern",
+    "meaning_fa": "مدرن، نوین، امروزی",
+    "phonetic": "/ˈmɑːdərn/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Modern design balances space and clarity.",
+        "fa": "طراحی مدرن بین فضا و وضوح تعادل ایجاد می‌کند."
+      },
+      {
+        "en": "We visited a modern art gallery.",
+        "fa": "از یک گالری هنر مدرن بازدید کردیم."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0095",
+    "word": "necessary",
+    "meaning_fa": "ضروری، لازم",
+    "phonetic": "/ˈnesəseri/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Is exact alarm access necessary here?",
+        "fa": "آیا دسترسی به آلارم دقیق در این‌جا ضروری است؟"
+      },
+      {
+        "en": "Sleep is necessary for strong recall.",
+        "fa": "خواب برای یادآوری قوی ضروری است."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0096",
+    "word": "nervous",
+    "meaning_fa": "مضطرب، دستپاچه",
+    "phonetic": "/ˈnɜːrvəs/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "It is normal to feel nervous before tests.",
+        "fa": "طبیعی است قبل از امتحان کمی مضطرب باشی."
+      },
+      {
+        "en": "She smiled to calm the nervous speaker.",
+        "fa": "او لبخند زد تا سخنران مضطرب را آرام کند."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0097",
+    "word": "ordinary",
+    "meaning_fa": "معمولی، عادی",
+    "phonetic": "/ˈɔːrdəneri/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Great habits turn ordinary days extraordinary.",
+        "fa": "عادت‌های عالی روزهای معمولی را فوق‌العاده می‌کنند."
+      },
+      {
+        "en": "It started as an ordinary Tuesday morning.",
+        "fa": "به‌عنوان یک صبح سه‌شنبه معمولی شروع شد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0098",
+    "word": "organize",
+    "meaning_fa": "مرتب کردن، سازمان‌دهی کردن",
+    "phonetic": "/ˈɔːrɡənaɪz/",
+    "pos_fa": "فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Organize your desk before studying.",
+        "fa": "قبل از مطالعه میزت را مرتب کن."
+      },
+      {
+        "en": "She organized the trip smoothly.",
+        "fa": "او سفر را به‌خوبی سازمان‌دهی کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0099",
+    "word": "patient",
+    "meaning_fa": "صبور، بیمار",
+    "phonetic": "/ˈpeɪʃənt/",
+    "pos_fa": "صفت / اسم",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Be patient with yourself while learning.",
+        "fa": "در طول یادگیری با خودت صبور باش."
+      },
+      {
+        "en": "The nurse checked each patient kindly.",
+        "fa": "پرستار با مهربانی هر بیمار را بررسی کرد."
+      }
+    ],
+    "level": "B1"
+  },
+  {
+    "id": "b1_0100",
+    "word": "peaceful",
+    "meaning_fa": "آرام، صلح‌آمیز، پرآرامش",
+    "phonetic": "/ˈpiːsfəl/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Early morning feels peaceful and quiet.",
+        "fa": "صبح زود آرام و ساکت است."
+      },
+      {
+        "en": "They stayed in a peaceful mountain cabin.",
+        "fa": "آن‌ها در کلبه‌ای آرام در کوهستان اقامت کردند."
+      }
+    ],
+    "level": "B1"
+  }
+]

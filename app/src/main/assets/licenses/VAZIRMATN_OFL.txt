@@ -1,0 +1,7 @@
+SIL Open Font License (OFL) Version 1.1 — Vazirmatn Font Family
+Copyright (c) 2015-2022, The Vazirmatn Project Authors (Saber Rastikerdar, https://github.com/rastikerdar/vazirmatn)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the conditions of the SIL Open Font License v1.1 (https://scripts.sil.org/OFL).
+
+Full license text is available at https://openfontlicense.org/open-font-license-official-text/

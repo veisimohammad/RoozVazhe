@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "a2_0001",
+    "word": "improve",
+    "meaning_fa": "بهبود دادن، بهتر شدن",
+    "phonetic": "/ɪmˈpruːv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "I want to improve my English.",
+        "fa": "می‌خواهم انگلیسی‌ام را بهتر کنم."
+      },
+      {
+        "en": "His health is improving.",
+        "fa": "حال او رو به بهبود است."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0002",
+    "word": "sunrise",
+    "meaning_fa": "طلوع آفتاب",
+    "phonetic": "/ˈsʌnraɪz/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We woke up early to watch the sunrise.",
+        "fa": "زود بیدار شدیم تا طلوع آفتاب را تماشا کنیم."
+      },
+      {
+        "en": "The desert looks magical at sunrise.",
+        "fa": "کویر هنگام طلوع آفتاب جادویی به نظر می‌رسد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0003",
+    "word": "weather",
+    "meaning_fa": "آب‌وهوا",
+    "phonetic": "/ˈweðər/",
+    "pos_fa": "اسم",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "The weather is sunny and mild today.",
+        "fa": "آب‌وهوا امروز آفتابی و معتدل است."
+      },
+      {
+        "en": "Check the weather before packing.",
+        "fa": "قبل از بستن چمدان آب‌وهوا را بررسی کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0004",
+    "word": "wind",
+    "meaning_fa": "باد",
+    "phonetic": "/wɪnd/",
+    "pos_fa": "اسم",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "A cool wind blew through the trees.",
+        "fa": "باد خنکی میان درخت‌ها وزید."
+      },
+      {
+        "en": "The wind knocked over the empty chair.",
+        "fa": "باد صندلی خالی را زمین انداخت."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0005",
+    "word": "autumn",
+    "meaning_fa": "پاییز",
+    "phonetic": "/ˈɔːtəm/",
+    "pos_fa": "اسم",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "Golden leaves cover the path in autumn.",
+        "fa": "برگ‌های طلایی مسیر را در پاییز می‌پوشانند."
+      },
+      {
+        "en": "Autumn evenings feel crisp and calm.",
+        "fa": "عصرهای پاییز خنک و آرام هستند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0006",
+    "word": "ticket",
+    "meaning_fa": "بلیت",
+    "phonetic": "/ˈtɪkɪt/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Show your ticket at the entrance gate.",
+        "fa": "بلیتتان را در ورودی نشان دهید."
+      },
+      {
+        "en": "We booked train tickets online.",
+        "fa": "بلیت قطار را آنلاین رزرو کردیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0007",
+    "word": "airport",
+    "meaning_fa": "فرودگاه",
+    "phonetic": "/ˈerpɔːrt/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Arrive at the airport two hours early.",
+        "fa": "دو ساعت زودتر به فرودگاه برس."
+      },
+      {
+        "en": "The taxi dropped us at the airport.",
+        "fa": "تاکسی ما را در فرودگاه پیاده کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0008",
+    "word": "luggage",
+    "meaning_fa": "چمدان، بار سفر",
+    "phonetic": "/ˈlʌɡɪdʒ/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Pack your luggage lightly for the weekend.",
+        "fa": "برای آخر هفته بار سفرت را سبک ببند."
+      },
+      {
+        "en": "Never leave luggage unattended.",
+        "fa": "هرگز چمدانت را بدون مراقب رها نکن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0009",
+    "word": "passport",
+    "meaning_fa": "گذرنامه، پاسپورت",
+    "phonetic": "/ˈpæspɔːrt/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Keep your passport in a safe pocket.",
+        "fa": "گذرنامه‌ات را در جیب امنی نگه دار."
+      },
+      {
+        "en": "My passport expires next autumn.",
+        "fa": "گذرنامه‌ام پاییز آینده منقضی می‌شود."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0010",
+    "word": "journey",
+    "meaning_fa": "سفر، مسافرت",
+    "phonetic": "/ˈdʒɜːrni/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "The mountain journey lasted five hours.",
+        "fa": "سفر کوهستانی پنج ساعت طول کشید."
+      },
+      {
+        "en": "Have a safe and pleasant journey!",
+        "fa": "سفر ایمن و خوشی داشته باشی!"
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0011",
+    "word": "bridge",
+    "meaning_fa": "پل",
+    "phonetic": "/brɪdʒ/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "We walked across the historic stone bridge.",
+        "fa": "از روی پل سنگی تاریخی عبور کردیم."
+      },
+      {
+        "en": "Lights reflected beneath the bridge.",
+        "fa": "چراغ‌ها زیر پل منعکس می‌شدند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0012",
+    "word": "neighbor",
+    "meaning_fa": "همسایه",
+    "phonetic": "/ˈneɪbər/",
+    "pos_fa": "اسم",
+    "category": "family",
+    "examples": [
+      {
+        "en": "Our kind neighbor lent us a ladder.",
+        "fa": "همسایه مهربانمان یک نردبان به ما قرض داد."
+      },
+      {
+        "en": "We greeted the new neighbors warmly.",
+        "fa": "به گرمی به همسایه‌های جدید سلام کردیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0013",
+    "word": "knife",
+    "meaning_fa": "چاقو، کارد",
+    "phonetic": "/naɪf/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "Use a sharp knife to slice the bread.",
+        "fa": "برای برش دادن نان از چاقوی تیز استفاده کن."
+      },
+      {
+        "en": "Keep knives out of children's reach.",
+        "fa": "چاقوها را دور از دسترس کودکان نگه دار."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0014",
+    "word": "angry",
+    "meaning_fa": "عصبانی، خشمگین",
+    "phonetic": "/ˈæŋɡri/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Don't reply while you feel angry.",
+        "fa": "وقتی عصبانی هستی پاسخ نده."
+      },
+      {
+        "en": "He was angry about the long delay.",
+        "fa": "او از تأخیر طولانی عصبانی بود."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0015",
+    "word": "excited",
+    "meaning_fa": "هیجان‌زده",
+    "phonetic": "/ɪkˈsaɪtɪd/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "The kids are excited about the school trip.",
+        "fa": "بچه‌ها درباره اردوی مدرسه هیجان‌زده‌اند."
+      },
+      {
+        "en": "I am excited to try this new recipe.",
+        "fa": "از امتحان کردن این دستور جدید هیجان‌زده‌ام."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0016",
+    "word": "worried",
+    "meaning_fa": "نگران، مضطرب",
+    "phonetic": "/ˈwɜːrid/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Don't be worried about the test.",
+        "fa": "نگران امتحان نباش."
+      },
+      {
+        "en": "She looked worried when he didn't call.",
+        "fa": "وقتی او زنگ نزد، نگران به نظر می‌رسید."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0017",
+    "word": "proud",
+    "meaning_fa": "مفتخر، سربلند",
+    "phonetic": "/praʊd/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Your parents are proud of your effort.",
+        "fa": "والدینت به تلاش تو افتخار می‌کنند."
+      },
+      {
+        "en": "He felt proud after finishing the marathon.",
+        "fa": "او بعد از پایان ماراتن احساس سربلندی کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0018",
+    "word": "polite",
+    "meaning_fa": "مؤدب، باادب",
+    "phonetic": "/pəˈlaɪt/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Always be polite to strangers.",
+        "fa": "همیشه با غریبه‌ها مؤدب باش."
+      },
+      {
+        "en": "She wrote a polite thank-you note.",
+        "fa": "او یک یادداشت تشکر مؤدبانه نوشت."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0019",
+    "word": "brave",
+    "meaning_fa": "شجاع، دلیر",
+    "phonetic": "/breɪv/",
+    "pos_fa": "صفت",
+    "category": "society",
+    "examples": [
+      {
+        "en": "The brave firefighter rescued the puppy.",
+        "fa": "آتش‌نشان شجاع توله‌سگ را نجات داد."
+      },
+      {
+        "en": "It was brave of you to speak up.",
+        "fa": "شجاعت تو بود که نظرت را گفتی."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0020",
+    "word": "calm",
+    "meaning_fa": "آرام، خونسرد",
+    "phonetic": "/kɑːm/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Stay calm during difficult moments.",
+        "fa": "در لحظات دشوار آرام بمان."
+      },
+      {
+        "en": "The lake looked calm at dawn.",
+        "fa": "دریاچه در سپیده‌دم آرام به نظر می‌رسید."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0021",
+    "word": "clever",
+    "meaning_fa": "باهوش، زیرک",
+    "phonetic": "/ˈklevər/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "What a clever way to organize notes!",
+        "fa": "چه روش هوشمندانه‌ای برای مرتب کردن یادداشت‌ها!"
+      },
+      {
+        "en": "The clever student solved it quickly.",
+        "fa": "دانش‌آموز باهوش آن را سریع حل کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0022",
+    "word": "loud",
+    "meaning_fa": "بلند، پرسرصدا",
+    "phonetic": "/laʊd/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The music was too loud for sleeping.",
+        "fa": "موسیقی برای خوابیدن خیلی بلند بود."
+      },
+      {
+        "en": "We heard a loud knock downstairs.",
+        "fa": "صدای ضربه بلندی از طبقه پایین شنیدیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0023",
+    "word": "heavy",
+    "meaning_fa": "سنگین",
+    "phonetic": "/ˈhevi/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "This suitcase is too heavy to lift alone.",
+        "fa": "این چمدان برای بلند کردن به تنهایی خیلی سنگین است."
+      },
+      {
+        "en": "Heavy rain flooded the street.",
+        "fa": "باران سنگین خیابان را پر از آب کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0024",
+    "word": "empty",
+    "meaning_fa": "خالی",
+    "phonetic": "/ˈempti/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The parking lot was almost empty.",
+        "fa": "پارکینگ تقریباً خالی بود."
+      },
+      {
+        "en": "Please recycle the empty plastic bottle.",
+        "fa": "لطفاً بطری پلاستیکی خالی را بازیافت کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0025",
+    "word": "safe",
+    "meaning_fa": "امن، سالم",
+    "phonetic": "/seɪf/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "This neighborhood feels safe at night.",
+        "fa": "این محله شب‌ها امن به نظر می‌رسد."
+      },
+      {
+        "en": "Text me when you get home safe.",
+        "fa": "وقتی سالم رسیدی خانه پیام بده."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0026",
+    "word": "dangerous",
+    "meaning_fa": "خطرناک",
+    "phonetic": "/ˈdeɪndʒərəs/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Swimming in strong waves is dangerous.",
+        "fa": "شنا کردن در موج‌های قوی خطرناک است."
+      },
+      {
+        "en": "Icy roads can be very dangerous.",
+        "fa": "جاده‌های یخی می‌توانند بسیار خطرناک باشند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0027",
+    "word": "strong",
+    "meaning_fa": "قوی، نیرومند",
+    "phonetic": "/strɔːŋ/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "She has a strong memory for faces.",
+        "fa": "او حافظه قوی‌ای برای چهره‌ها دارد."
+      },
+      {
+        "en": "Daily exercise makes muscles strong.",
+        "fa": "ورزش روزانه عضلات را قوی می‌کند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0028",
+    "word": "weak",
+    "meaning_fa": "ضعیف",
+    "phonetic": "/wiːk/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The phone signal is weak inside the tunnel.",
+        "fa": "آنتن گوشی داخل تونل ضعیف است."
+      },
+      {
+        "en": "He felt weak after the fever.",
+        "fa": "او بعد از تب احساس ضعف کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0029",
+    "word": "arrive",
+    "meaning_fa": "رسیدن",
+    "phonetic": "/əˈraɪv/",
+    "pos_fa": "فعل",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "We expect to arrive before sunset.",
+        "fa": "انتظار داریم قبل از غروب برسیم."
+      },
+      {
+        "en": "Her package arrived this morning.",
+        "fa": "بسته او امروز صبح رسید."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0030",
+    "word": "borrow",
+    "meaning_fa": "قرض گرفتن",
+    "phonetic": "/ˈbɔːroʊ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "May I borrow your dictionary for a minute?",
+        "fa": "می‌توانم فرهنگ لغتت را یک دقیقه قرض بگیرم؟"
+      },
+      {
+        "en": "Students can borrow three books weekly.",
+        "fa": "دانش‌آموزان هفتگی می‌توانند سه کتاب امانت بگیرند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0031",
+    "word": "lend",
+    "meaning_fa": "قرض دادن",
+    "phonetic": "/lend/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Can you lend me a charger?",
+        "fa": "می‌توانی یک شارژر به من قرض بدهی؟"
+      },
+      {
+        "en": "She kindly lent me her umbrella.",
+        "fa": "او با مهربانی چترش را به من قرض داد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0032",
+    "word": "promise",
+    "meaning_fa": "قول دادن، وعده",
+    "phonetic": "/ˈprɑːmɪs/",
+    "pos_fa": "فعل / اسم",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "I promise to call you tonight.",
+        "fa": "قول می‌دهم امشب به تو زنگ بزنم."
+      },
+      {
+        "en": "Always try to keep your promises.",
+        "fa": "همیشه سعی کن به قول‌هایت عمل کنی."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0033",
+    "word": "explain",
+    "meaning_fa": "توضیح دادن",
+    "phonetic": "/ɪkˈspleɪn/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Could you explain that rule again?",
+        "fa": "می‌توانید آن قانون را دوباره توضیح دهید؟"
+      },
+      {
+        "en": "He explained the chart step by step.",
+        "fa": "او نمودار را قدم به قدم توضیح داد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0034",
+    "word": "invite",
+    "meaning_fa": "دعوت کردن",
+    "phonetic": "/ɪnˈvaɪt/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "We invited all our cousins to the dinner.",
+        "fa": "همه فامیل‌ها را به شام دعوت کردیم."
+      },
+      {
+        "en": "Thank you for inviting me today.",
+        "fa": "ممنون که امروز من را دعوت کردی."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0035",
+    "word": "choose",
+    "meaning_fa": "انتخاب کردن",
+    "phonetic": "/tʃuːz/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Choose the theme that feels comfortable.",
+        "fa": "تمی را انتخاب کن که برایت راحت است."
+      },
+      {
+        "en": "It is hard to choose just one book.",
+        "fa": "انتخاب فقط یک کتاب سخت است."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0036",
+    "word": "decide",
+    "meaning_fa": "تصمیم گرفتن",
+    "phonetic": "/dɪˈsaɪd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We need to decide where to go tonight.",
+        "fa": "باید تصمیم بگیریم امشب کجا برویم."
+      },
+      {
+        "en": "She decided to study graphic design.",
+        "fa": "او تصمیم گرفت طراحی گرافیک بخواند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0037",
+    "word": "prepare",
+    "meaning_fa": "آماده کردن، تدارک دیدن",
+    "phonetic": "/prɪˈper/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Start preparing for the exam early.",
+        "fa": "آمادگی برای امتحان را زود شروع کن."
+      },
+      {
+        "en": "Dad prepared fresh salad for lunch.",
+        "fa": "پدر سالاد تازه برای ناهار آماده کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0038",
+    "word": "carry",
+    "meaning_fa": "حمل کردن، بردن",
+    "phonetic": "/ˈkæri/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Let me carry those heavy groceries.",
+        "fa": "بگذار آن خریدهای سنگین را من بیاورم."
+      },
+      {
+        "en": "She always carries a water bottle.",
+        "fa": "او همیشه یک بطری آب همراه دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0039",
+    "word": "fix",
+    "meaning_fa": "تعمیر کردن، درست کردن",
+    "phonetic": "/fɪks/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "He fixed the broken chair quickly.",
+        "fa": "او صندلی شکسته را سریع تعمیر کرد."
+      },
+      {
+        "en": "Can you fix the loose door handle?",
+        "fa": "می‌توانی دستگیره شل در را درست کنی؟"
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0040",
+    "word": "cleanse",
+    "meaning_fa": "پاک‌سازی کردن",
+    "phonetic": "/klenz/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Cleanse your face gently with cool water.",
+        "fa": "صورتت را با آب خنک به‌آرامی پاک‌سازی کن."
+      },
+      {
+        "en": "Rain seems to cleanse the city air.",
+        "fa": "باران به نظر می‌رسد هوای شهر را پاک می‌کند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0041",
+    "word": "share",
+    "meaning_fa": "به اشتراک گذاشتن",
+    "phonetic": "/ʃer/",
+    "pos_fa": "فعل",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Share your notes with classmates.",
+        "fa": "یادداشت‌هایت را با همکلاسی‌ها به اشتراک بگذار."
+      },
+      {
+        "en": "They shared a large pizza together.",
+        "fa": "آن‌ها یک پیتزای بزرگ را با هم تقسیم کردند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0042",
+    "word": "save",
+    "meaning_fa": "ذخیره کردن، پس‌انداز کردن",
+    "phonetic": "/seɪv/",
+    "pos_fa": "فعل",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "Save the document before closing it.",
+        "fa": "قبل از بستن فایل آن را ذخیره کن."
+      },
+      {
+        "en": "I save part of my salary monthly.",
+        "fa": "بخشی از حقوقم را ماهانه پس‌انداز می‌کنم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0043",
+    "word": "spend",
+    "meaning_fa": "صرف کردن، خرج کردن",
+    "phonetic": "/spend/",
+    "pos_fa": "فعل",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "Spend ten minutes reviewing every night.",
+        "fa": "هر شب ده دقیقه برای مرور وقت بگذار."
+      },
+      {
+        "en": "He spent too much on gadgets.",
+        "fa": "او بیش از حد برای وسایل الکترونیکی خرج کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0044",
+    "word": "receive",
+    "meaning_fa": "دریافت کردن",
+    "phonetic": "/rɪˈsiːv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Did you receive my email yesterday?",
+        "fa": "آیا دیروز ایمیل من را دریافت کردی؟"
+      },
+      {
+        "en": "Winners will receive a certificate.",
+        "fa": "برندگان یک گواهی دریافت خواهند کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0045",
+    "word": "smile",
+    "meaning_fa": "لبخند زدن، لبخند",
+    "phonetic": "/smaɪl/",
+    "pos_fa": "فعل / اسم",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Her warm smile brightened the room.",
+        "fa": "لبخند گرم او فضا را روشن کرد."
+      },
+      {
+        "en": "Smile for the camera!",
+        "fa": "برای دوربین لبخند بزن!"
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0046",
+    "word": "laugh",
+    "meaning_fa": "خندیدن",
+    "phonetic": "/læf/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "We laughed at his funny story.",
+        "fa": "به داستان خنده‌دارش خندیدیم."
+      },
+      {
+        "en": "It feels wonderful to laugh with friends.",
+        "fa": "خندیدن با دوستان حس فوق‌العاده‌ای دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0047",
+    "word": "cry",
+    "meaning_fa": "گریه کردن",
+    "phonetic": "/kraɪ/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Onions always make me cry.",
+        "fa": "پیاز همیشه اشک من را درمی‌آورد."
+      },
+      {
+        "en": "The baby cried because he was sleepy.",
+        "fa": "نوزاد گریه کرد چون خوابش می‌آمد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0048",
+    "word": "dream",
+    "meaning_fa": "رؤیا، خواب دیدن",
+    "phonetic": "/driːm/",
+    "pos_fa": "اسم / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Never stop chasing your biggest dream.",
+        "fa": "هرگز از دنبال کردن بزرگ‌ترین رؤیایت دست نکش."
+      },
+      {
+        "en": "I had a strange dream last night.",
+        "fa": "دیشب خواب عجیبی دیدم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0049",
+    "word": "change",
+    "meaning_fa": "تغییر دادن، عوض کردن",
+    "phonetic": "/tʃeɪndʒ/",
+    "pos_fa": "فعل / اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Small daily habits can change your life.",
+        "fa": "عادت‌های کوچک روزانه می‌توانند زندگی‌ات را تغییر دهند."
+      },
+      {
+        "en": "The weather changes quickly in spring.",
+        "fa": "آب‌وهوا در بهار سریع تغییر می‌کند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0050",
+    "word": "office",
+    "meaning_fa": "دفتر کار، اداره",
+    "phonetic": "/ˈɔːfɪs/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Our office is located on the fifth floor.",
+        "fa": "دفتر ما در طبقه پنجم قرار دارد."
+      },
+      {
+        "en": "She stays late at the office on Mondays.",
+        "fa": "او دوشنبه‌ها تا دیر وقت در اداره می‌ماند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0051",
+    "word": "manager",
+    "meaning_fa": "مدیر",
+    "phonetic": "/ˈmænɪdʒər/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "The manager praised our team's hard work.",
+        "fa": "مدیر تلاش تیم ما را تحسین کرد."
+      },
+      {
+        "en": "Speak to the store manager about refunds.",
+        "fa": "درباره بازپرداخت با مدیر فروشگاه صحبت کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0052",
+    "word": "project",
+    "meaning_fa": "پروژه، طرح",
+    "phonetic": "/ˈprɑːdʒekt/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "We finished the design project ahead of time.",
+        "fa": "پروژه طراحی را زودتر از موعد تمام کردیم."
+      },
+      {
+        "en": "This project requires careful teamwork.",
+        "fa": "این پروژه به کار تیمی دقیق نیاز دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0053",
+    "word": "customer",
+    "meaning_fa": "مشتری",
+    "phonetic": "/ˈkʌstəmər/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "Every customer deserves polite service.",
+        "fa": "هر مشتری سزاوار خدمات مؤدبانه است."
+      },
+      {
+        "en": "The bakery has many loyal customers.",
+        "fa": "نانوایی مشتریان وفادار زیادی دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0054",
+    "word": "service",
+    "meaning_fa": "خدمات، سرویس",
+    "phonetic": "/ˈsɜːrvɪs/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "The hotel offers excellent room service.",
+        "fa": "هتل خدمات اتاق عالی ارائه می‌دهد."
+      },
+      {
+        "en": "Customer service answered my call fast.",
+        "fa": "پشتیبانی مشتریان سریع پاسخ تماس من را داد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0055",
+    "word": "meeting",
+    "meaning_fa": "جلسه، نشست",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Our weekly meeting lasts thirty minutes.",
+        "fa": "جلسه هفتگی ما سی دقیقه طول می‌کشد."
+      },
+      {
+        "en": "Please bring your notes to the meeting.",
+        "fa": "لطفاً یادداشت‌هایت را به جلسه بیاور."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0056",
+    "word": "email",
+    "meaning_fa": "ایمیل، پست الکترونیکی",
+    "phonetic": "/ˈiːmeɪl/",
+    "pos_fa": "اسم / فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "I will send the files by email today.",
+        "fa": "امروز فایل‌ها را با ایمیل ارسال می‌کنم."
+      },
+      {
+        "en": "Check your email for the confirmation link.",
+        "fa": "ایمیلت را برای لینک تأیید بررسی کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0057",
+    "word": "screen",
+    "meaning_fa": "صفحه‌نمایش، پرده",
+    "phonetic": "/skriːn/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Lower your screen brightness at night.",
+        "fa": "شب‌ها روشنایی صفحه‌نمایش را کم کن."
+      },
+      {
+        "en": "The movie looks amazing on a big screen.",
+        "fa": "فیلم روی پرده بزرگ شگفت‌انگیز است."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0058",
+    "word": "password",
+    "meaning_fa": "رمز عبور، گذرواژه",
+    "phonetic": "/ˈpæswɜːrd/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Never share your password with anyone.",
+        "fa": "هرگز رمز عبورت را با کسی به اشتراک نگذار."
+      },
+      {
+        "en": "Choose a strong password with numbers.",
+        "fa": "یک گذرواژه قوی همراه با اعداد انتخاب کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0059",
+    "word": "battery",
+    "meaning_fa": "باتری",
+    "phonetic": "/ˈbætəri/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "My laptop battery lasts eight hours.",
+        "fa": "باتری لپ‌تاپم هشت ساعت دوام می‌آورد."
+      },
+      {
+        "en": "Save battery by dimming the display.",
+        "fa": "با کم کردن نور صفحه در باتری صرفه‌جویی کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0060",
+    "word": "download",
+    "meaning_fa": "دانلود کردن، بارگیری",
+    "phonetic": "/ˈdaʊnloʊd/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Download the map to use it offline.",
+        "fa": "نقشه را دانلود کن تا آفلاین استفاده کنی."
+      },
+      {
+        "en": "The file finished downloading in seconds.",
+        "fa": "بارگیری فایل در چند ثانیه تمام شد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0061",
+    "word": "upload",
+    "meaning_fa": "آپلود کردن، بارگذاری",
+    "phonetic": "/ˈʌploʊd/",
+    "pos_fa": "فعل",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Upload your photos to the shared folder.",
+        "fa": "عکس‌هایت را در پوشه مشترک بارگذاری کن."
+      },
+      {
+        "en": "She uploaded a short tutorial video.",
+        "fa": "او یک ویدیوی آموزشی کوتاه آپلود کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0062",
+    "word": "health",
+    "meaning_fa": "سلامتی، تندرستی",
+    "phonetic": "/helθ/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Good sleep protects your physical health.",
+        "fa": "خواب خوب از سلامت جسمانی‌ات محافظت می‌کند."
+      },
+      {
+        "en": "Regular walks improve mental health too.",
+        "fa": "پیاده‌روی منظم سلامت روان را هم بهبود می‌بخشد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0063",
+    "word": "medicine",
+    "meaning_fa": "دارو، پزشکی",
+    "phonetic": "/ˈmedəsən/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Take this medicine twice after meals.",
+        "fa": "این دارو را روزی دو بار بعد از غذا مصرف کن."
+      },
+      {
+        "en": "She is studying medicine at university.",
+        "fa": "او در دانشگاه پزشکی می‌خواند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0064",
+    "word": "exercise",
+    "meaning_fa": "ورزش، تمرین",
+    "phonetic": "/ˈeksərsaɪz/",
+    "pos_fa": "اسم / فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Thirty minutes of exercise boosts your mood.",
+        "fa": "سی دقیقه ورزش روحیه‌ات را بهتر می‌کند."
+      },
+      {
+        "en": "Complete the vocabulary exercise tonight.",
+        "fa": "امشب تمرین واژگان را کامل کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0065",
+    "word": "pain",
+    "meaning_fa": "درد",
+    "phonetic": "/peɪn/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Stretching reduced the pain in my neck.",
+        "fa": "حرکات کششی درد گردنم را کم کرد."
+      },
+      {
+        "en": "He felt sharp pain in his knee.",
+        "fa": "او درد شدیدی در زانویش حس کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0066",
+    "word": "forest",
+    "meaning_fa": "جنگل",
+    "phonetic": "/ˈfɔːrɪst/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Northern Iran is famous for lush forests.",
+        "fa": "شمال ایران به خاطر جنگل‌های سرسبزش مشهور است."
+      },
+      {
+        "en": "We camped safely beside the pine forest.",
+        "fa": "در کنار جنگل کاج با امنیت کمپ زدیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0067",
+    "word": "desert",
+    "meaning_fa": "کویر، بیابان",
+    "phonetic": "/ˈdezərt/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Nights in the desert can be surprisingly cold.",
+        "fa": "شب‌های کویر می‌تواند به‌طور شگفت‌انگیزی سرد باشد."
+      },
+      {
+        "en": "Starry skies shine brightly over the desert.",
+        "fa": "آسمان پرستاره بر فراز کویر می‌درخشد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0068",
+    "word": "island",
+    "meaning_fa": "جزیره",
+    "phonetic": "/ˈaɪlənd/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Qeshm is the largest island in the Persian Gulf.",
+        "fa": "قشم بزرگ‌ترین جزیره خلیج فارس است."
+      },
+      {
+        "en": "We took a boat across to the island.",
+        "fa": "با قایق به سمت جزیره رفتیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0069",
+    "word": "ocean",
+    "meaning_fa": "اقیانوس",
+    "phonetic": "/ˈoʊʃən/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Whales travel thousands of miles in the ocean.",
+        "fa": "نهنگ‌ها هزاران مایل در اقیانوس سفر می‌کنند."
+      },
+      {
+        "en": "We heard ocean waves all night long.",
+        "fa": "تمام شب صدای موج‌های اقیانوس را شنیدیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0070",
+    "word": "lake",
+    "meaning_fa": "دریاچه",
+    "phonetic": "/leɪk/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "The calm lake mirrored the snowy mountains.",
+        "fa": "دریاچه آرام تصویر کوه‌های برفی را منعکس می‌کرد."
+      },
+      {
+        "en": "Let's rent a small boat on the lake.",
+        "fa": "بیایید یک قایق کوچک روی دریاچه کرایه کنیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0071",
+    "word": "nature",
+    "meaning_fa": "طبیعت",
+    "phonetic": "/ˈneɪtʃər/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Spending time in nature lowers stress.",
+        "fa": "گذراندن وقت در طبیعت استرس را کاهش می‌دهد."
+      },
+      {
+        "en": "Please respect nature and pick up litter.",
+        "fa": "لطفاً به طبیعت احترام بگذار و زباله‌ها را بردار."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0072",
+    "word": "planet",
+    "meaning_fa": "سیاره",
+    "phonetic": "/ˈplænɪt/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Earth is the only planet we call home.",
+        "fa": "زمین تنها سیاره‌ای است که خانه می‌نامیم."
+      },
+      {
+        "en": "We must protect our planet for children.",
+        "fa": "باید از سیاره‌مان برای کودکان محافظت کنیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0073",
+    "word": "hobby",
+    "meaning_fa": "سرگرمی، علاقه",
+    "phonetic": "/ˈhɑːbi/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Photography is my favorite weekend hobby.",
+        "fa": "عکاسی سرگرمی آخر هفته مورد علاقه من است."
+      },
+      {
+        "en": "A creative hobby keeps the mind fresh.",
+        "fa": "یک سرگرمی خلاقانه ذهن را شاداب نگه می‌دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0074",
+    "word": "painting",
+    "meaning_fa": "نقاشی، تابلو",
+    "phonetic": "/ˈpeɪntɪŋ/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "The museum displayed a rare oil painting.",
+        "fa": "موزه یک نقاشی رنگ روغن نادر را به نمایش گذاشت."
+      },
+      {
+        "en": "She enjoys watercolor painting after work.",
+        "fa": "او بعد از کار از نقاشی آبرنگ لذت می‌برد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0075",
+    "word": "camera",
+    "meaning_fa": "دوربین",
+    "phonetic": "/ˈkæmrə/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "Bring your camera for the sunset view.",
+        "fa": "برای منظره غروب دوربینت را بیاور."
+      },
+      {
+        "en": "This phone has a sharp night camera.",
+        "fa": "این گوشی دوربین شب باکیفیتی دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0076",
+    "word": "guitar",
+    "meaning_fa": "گیتار",
+    "phonetic": "/ɡɪˈtɑːr/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "He practices acoustic guitar every evening.",
+        "fa": "او هر عصر گیتار آکوستیک تمرین می‌کند."
+      },
+      {
+        "en": "They sang songs around the guitar player.",
+        "fa": "آن‌ها دور نوازنده گیتار آواز خواندند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0077",
+    "word": "bicycle",
+    "meaning_fa": "دوچرخه",
+    "phonetic": "/ˈbaɪsɪkəl/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Riding a bicycle saves money and fuel.",
+        "fa": "دوچرخه‌سواری در پول و سوخت صرفه‌جویی می‌کند."
+      },
+      {
+        "en": "Lock your bicycle outside the station.",
+        "fa": "دوچرخه‌ات را بیرون ایستگاه قفل کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0078",
+    "word": "advice",
+    "meaning_fa": "نصیحت، پیشنهاد",
+    "phonetic": "/ədˈvaɪs/",
+    "pos_fa": "اسم",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Thank you for that helpful advice.",
+        "fa": "ممنون از این راهنمایی مفید."
+      },
+      {
+        "en": "Ask your mentor for career advice.",
+        "fa": "از راهنمایت برای مشاوره شغلی کمک بگیر."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0079",
+    "word": "reason",
+    "meaning_fa": "دلیل، علت",
+    "phonetic": "/ˈriːzən/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Give me one good reason to stay home.",
+        "fa": "یک دلیل خوب برای ماندن در خانه بگو."
+      },
+      {
+        "en": "The main reason was heavy traffic.",
+        "fa": "دلیل اصلی ترافیک سنگین بود."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0080",
+    "word": "result",
+    "meaning_fa": "نتیجه، پیامد",
+    "phonetic": "/rɪˈzʌlt/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Exam results will be posted tomorrow.",
+        "fa": "نتایج امتحان فردا منتشر می‌شوند."
+      },
+      {
+        "en": "Great results come from steady practice.",
+        "fa": "نتایج عالی از تمرین مداوم به دست می‌آیند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0081",
+    "word": "mistake",
+    "meaning_fa": "اشتباه، خطا",
+    "phonetic": "/mɪˈsteɪk/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Every mistake teaches you something new.",
+        "fa": "هر اشتباه چیز جدیدی به تو یاد می‌دهد."
+      },
+      {
+        "en": "Check the form once more for mistakes.",
+        "fa": "فرم را یک بار دیگر برای اشتباهات بررسی کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0082",
+    "word": "goal",
+    "meaning_fa": "هدف، گل",
+    "phonetic": "/ɡoʊl/",
+    "pos_fa": "اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "My goal is to learn five hundred words.",
+        "fa": "هدف من یادگیری پانصد واژه است."
+      },
+      {
+        "en": "Set a realistic goal for each week.",
+        "fa": "برای هر هفته هدف واقع‌بینانه‌ای تعیین کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0083",
+    "word": "plan",
+    "meaning_fa": "برنامه، نقشه",
+    "phonetic": "/plæn/",
+    "pos_fa": "اسم / فعل",
+    "category": "work",
+    "examples": [
+      {
+        "en": "Do you have a plan for the weekend?",
+        "fa": "آیا برای آخر هفته برنامه‌ای داری؟"
+      },
+      {
+        "en": "We plan to launch the site in May.",
+        "fa": "قصد داریم سایت را در اردیبهشت راه‌اندازی کنیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0084",
+    "word": "future",
+    "meaning_fa": "آینده",
+    "phonetic": "/ˈfjuːtʃər/",
+    "pos_fa": "اسم / صفت",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Good habits shape a brighter future.",
+        "fa": "عادت‌های خوب آینده روشن‌تری می‌سازند."
+      },
+      {
+        "en": "We discussed our future travel ideas.",
+        "fa": "درباره ایده‌های سفر آینده‌مان صحبت کردیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0085",
+    "word": "moment",
+    "meaning_fa": "لحظه، آن",
+    "phonetic": "/ˈmoʊmənt/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Hold on a moment while I grab my coat.",
+        "fa": "یک لحظه صبر کن تا کتم را بردارم."
+      },
+      {
+        "en": "Enjoy the present moment fully.",
+        "fa": "از لحظه حال کاملاً لذت ببر."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0086",
+    "word": "chance",
+    "meaning_fa": "فرصت، شانس",
+    "phonetic": "/tʃæns/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Don't miss this chance to practice speaking.",
+        "fa": "این فرصت تمرین مکالمه را از دست نده."
+      },
+      {
+        "en": "Is there any chance of rain tonight?",
+        "fa": "آیا امشب احتمال بارش باران هست؟"
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0087",
+    "word": "event",
+    "meaning_fa": "رویداد، مراسم",
+    "phonetic": "/ɪˈvent/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Hundreds attended the cultural event.",
+        "fa": "صدها نفر در رویداد فرهنگی شرکت کردند."
+      },
+      {
+        "en": "Mark the event on your calendar.",
+        "fa": "مراسم را روی تقویمت علامت بزن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0088",
+    "word": "gift",
+    "meaning_fa": "هدیه، کادو",
+    "phonetic": "/ɡɪft/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "She wrapped the birthday gift in blue paper.",
+        "fa": "او هدیه تولد را در کاغذ آبی پیچید."
+      },
+      {
+        "en": "He has a natural gift for drawing.",
+        "fa": "او استعداد طبیعی در نقاشی دارد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0089",
+    "word": "travel",
+    "meaning_fa": "سفر کردن، مسافرت",
+    "phonetic": "/ˈtrævəl/",
+    "pos_fa": "فعل / اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "I love to travel by train across Iran.",
+        "fa": "عاشق سفر با قطار در سراسر ایران هستم."
+      },
+      {
+        "en": "Travel broadens your view of the world.",
+        "fa": "سفر دیدگاه تو را نسبت به جهان گسترده می‌کند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0090",
+    "word": "build",
+    "meaning_fa": "ساختن، بنا کردن",
+    "phonetic": "/bɪld/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Build a strong vocabulary step by step.",
+        "fa": "گام به گام دایره واژگان قوی بساز."
+      },
+      {
+        "en": "Workers are building a new footbridge.",
+        "fa": "کارگران مشغول ساختن یک پل عابر جدید هستند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0091",
+    "word": "practice",
+    "meaning_fa": "تمرین کردن، تمرین",
+    "phonetic": "/ˈpræktɪs/",
+    "pos_fa": "فعل / اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Practice speaking out loud for five minutes.",
+        "fa": "پنج دقیقه با صدای بلند مکالمه تمرین کن."
+      },
+      {
+        "en": "Daily practice turns effort into skill.",
+        "fa": "تمرین روزانه تلاش را به مهارت تبدیل می‌کند."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0092",
+    "word": "repeat",
+    "meaning_fa": "تکرار کردن",
+    "phonetic": "/rɪˈpiːt/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Listen and repeat the word twice.",
+        "fa": "گوش بده و واژه را دو بار تکرار کن."
+      },
+      {
+        "en": "Could you repeat your phone number?",
+        "fa": "ممکن است شماره تلفنت را تکرار کنی؟"
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0093",
+    "word": "review",
+    "meaning_fa": "مرور کردن، بازبینی",
+    "phonetic": "/rɪˈvjuː/",
+    "pos_fa": "فعل / اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Review learned words before going to sleep.",
+        "fa": "قبل از خواب واژه‌های یادگرفته‌شده را مرور کن."
+      },
+      {
+        "en": "Her book received a glowing review.",
+        "fa": "کتاب او نقد بسیار مثبتی دریافت کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0094",
+    "word": "check",
+    "meaning_fa": "بررسی کردن، چک کردن",
+    "phonetic": "/tʃek/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Check your progress on the statistics tab.",
+        "fa": "پیشرفتت را در تب آمار بررسی کن."
+      },
+      {
+        "en": "Double-check the gate number before boarding.",
+        "fa": "قبل از سوار شدن شماره گیت را دوباره چک کن."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0095",
+    "word": "follow",
+    "meaning_fa": "دنبال کردن، پیروی کردن",
+    "phonetic": "/ˈfɑːloʊ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Follow the arrows to reach the exit.",
+        "fa": "فلش‌ها را دنبال کن تا به خروجی برسی."
+      },
+      {
+        "en": "She followed a steady study routine.",
+        "fa": "او یک برنامه مطالعه منظم را دنبال کرد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0096",
+    "word": "agree",
+    "meaning_fa": "موافقت کردن",
+    "phonetic": "/əˈɡriː/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "I completely agree with your point.",
+        "fa": "کاملاً با نکته تو موافقم."
+      },
+      {
+        "en": "We agreed to meet again on Sunday.",
+        "fa": "توافق کردیم یکشنبه دوباره همدیگر را ببینیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0097",
+    "word": "enjoy",
+    "meaning_fa": "لذت بردن",
+    "phonetic": "/ɪnˈdʒɔɪ/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Enjoy your quiet cup of morning tea.",
+        "fa": "از فنجان چای صبحگاهی آرامت لذت ببر."
+      },
+      {
+        "en": "We truly enjoyed the live concert.",
+        "fa": "واقعاً از کنسرت زنده لذت بردیم."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0098",
+    "word": "grow",
+    "meaning_fa": "رشد کردن، بزرگ شدن",
+    "phonetic": "/ɡroʊ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Mint grows quickly on a sunny balcony.",
+        "fa": "نعنا در بالکن آفتابی سریع رشد می‌کند."
+      },
+      {
+        "en": "Your confidence will grow with daily review.",
+        "fa": "اعتمادبه‌نفست با مرور روزانه بیشتر می‌شود."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0099",
+    "word": "happen",
+    "meaning_fa": "اتفاق افتادن، رخ دادن",
+    "phonetic": "/ˈhæpən/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "What happened at the meeting today?",
+        "fa": "امروز در جلسه چه اتفاقی افتاد؟"
+      },
+      {
+        "en": "Good things happen when you stay patient.",
+        "fa": "وقتی صبور بمانی اتفاق‌های خوبی می‌افتد."
+      }
+    ],
+    "level": "A2"
+  },
+  {
+    "id": "a2_0100",
+    "word": "return",
+    "meaning_fa": "برگشتن، بازگرداندن",
+    "phonetic": "/rɪˈtɜːrn/",
+    "pos_fa": "فعل",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "He returned the library book on time.",
+        "fa": "او کتاب کتابخانه را به موقع برگرداند."
+      },
+      {
+        "en": "We plan to return before Sunday night.",
+        "fa": "قصد داریم قبل از یکشنبه‌شب برگردیم."
+      }
+    ],
+    "level": "A2"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "روزواژه",
+  "description": "اپلیکیشن آفلاین یادگیری واژگان انگلیسی (A1 تا B2) با ۵۰۰ واژه دوزبانه، یادآورهای هوشمند و مرور فاصله‌دار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

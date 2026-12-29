@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">روزواژه</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_review">مرور</string>
+    <string name="nav_words">واژه‌نامه</string>
+    <string name="nav_stats">آمار</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="action_learned">یاد گرفتم</string>
+    <string name="action_later">بعداً</string>
+    <string name="action_pronounce">تلفظ</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_add_word">افزودن واژه</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_pronounce_word">پخش تلفظ واژه</string>
+    <string name="cd_pronounce_example">پخش تلفظ مثال</string>
+    <string name="cd_add_word">افزودن واژه جدید</string>
+    <string name="cd_edit_word">ویرایش واژه</string>
+    <string name="cd_delete_word">حذف واژه</string>
+    <string name="cd_search">جست‌وجو</string>
+    <string name="cd_clear_search">پاک کردن جست‌وجو</string>
+    <string name="cd_study_hero">تصویر میز مطالعه صبحگاهی</string>
+    <string name="notif_channel_name">یادآوری واژگان روزواژه</string>
+    <string name="notif_channel_desc">اعلان‌های یادآوری هوشمند واژگان روزانه</string>
+    <string name="notif_action_learned">یاد گرفتم</string>
+    <string name="notif_action_later">بعداً</string>
+    <string name="notif_action_pronounce">تلفظ</string>
+    <string name="widget_description">نمایش واژه فعال روز و پیشرفت یادگیری با دکمه یاد گرفتم</string>
+</resources>

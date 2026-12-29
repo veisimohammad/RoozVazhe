@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "a1_0001",
+    "word": "hello",
+    "meaning_fa": "سلام، درود",
+    "phonetic": "/həˈloʊ/",
+    "pos_fa": "حرف ندا",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Hello, how are you today?",
+        "fa": "سلام، امروز حالتان چطور است؟"
+      },
+      {
+        "en": "She waved and said hello.",
+        "fa": "او دست تکان داد و سلام کرد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0002",
+    "word": "friend",
+    "meaning_fa": "دوست، رفیق",
+    "phonetic": "/frend/",
+    "pos_fa": "اسم",
+    "category": "family",
+    "examples": [
+      {
+        "en": "Ali is my best friend.",
+        "fa": "علی بهترین دوست من است."
+      },
+      {
+        "en": "We met some old friends at the cafe.",
+        "fa": "چند دوست قدیمی را در کافه دیدیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0003",
+    "word": "family",
+    "meaning_fa": "خانواده",
+    "phonetic": "/ˈfæməli/",
+    "pos_fa": "اسم",
+    "category": "family",
+    "examples": [
+      {
+        "en": "My family lives in Shiraz.",
+        "fa": "خانواده‌ام در شیراز زندگی می‌کنند."
+      },
+      {
+        "en": "I love spending weekends with my family.",
+        "fa": "عاشق گذراندن آخر هفته‌ها با خانواده‌ام هستم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0004",
+    "word": "house",
+    "meaning_fa": "خانه، منزل",
+    "phonetic": "/haʊs/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "They bought a small house near the park.",
+        "fa": "آن‌ها خانه کوچکی نزدیک پارک خریدند."
+      },
+      {
+        "en": "Our house has a sunny garden.",
+        "fa": "خانه ما یک باغ آفتابی دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0005",
+    "word": "room",
+    "meaning_fa": "اتاق",
+    "phonetic": "/ruːm/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "Please clean your room before dinner.",
+        "fa": "لطفاً قبل از شام اتاقت را تمیز کن."
+      },
+      {
+        "en": "This room has two large windows.",
+        "fa": "این اتاق دو پنجره بزرگ دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0006",
+    "word": "door",
+    "meaning_fa": "در، درب",
+    "phonetic": "/dɔːr/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "Please close the door behind you.",
+        "fa": "لطفاً در را پشت سرت ببند."
+      },
+      {
+        "en": "Someone is knocking at the door.",
+        "fa": "کسی در می‌زند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0007",
+    "word": "window",
+    "meaning_fa": "پنجره",
+    "phonetic": "/ˈwɪndoʊ/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "Open the window to let fresh air in.",
+        "fa": "پنجره را باز کن تا هوای تازه داخل بیاید."
+      },
+      {
+        "en": "Raindrops fell against the window.",
+        "fa": "قطره‌های باران به پنجره خوردند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0008",
+    "word": "table",
+    "meaning_fa": "میز",
+    "phonetic": "/ˈteɪbəl/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "The keys are on the kitchen table.",
+        "fa": "کلیدها روی میز آشپزخانه هستند."
+      },
+      {
+        "en": "We booked a table for four.",
+        "fa": "یک میز چهار نفره رزرو کردیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0009",
+    "word": "chair",
+    "meaning_fa": "صندلی",
+    "phonetic": "/tʃer/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "Pull up a chair and sit with us.",
+        "fa": "یک صندلی بردار و کنار ما بنشین."
+      },
+      {
+        "en": "This wooden chair is very comfortable.",
+        "fa": "این صندلی چوبی خیلی راحت است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0010",
+    "word": "water",
+    "meaning_fa": "آب",
+    "phonetic": "/ˈwɔːtər/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "Drink plenty of water every day.",
+        "fa": "هر روز آب کافی بنوش."
+      },
+      {
+        "en": "Could I have a glass of cold water?",
+        "fa": "ممکن است یک لیوان آب سرد به من بدهید؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0011",
+    "word": "bread",
+    "meaning_fa": "نان",
+    "phonetic": "/bred/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "I bought fresh bread from the bakery.",
+        "fa": "از نانوایی نان تازه خریدم."
+      },
+      {
+        "en": "He eats bread and cheese for breakfast.",
+        "fa": "او برای صبحانه نان و پنیر می‌خورد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0012",
+    "word": "milk",
+    "meaning_fa": "شیر",
+    "phonetic": "/mɪlk/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "She likes warm milk before sleeping.",
+        "fa": "او قبل از خواب شیر گرم دوست دارد."
+      },
+      {
+        "en": "We need to buy more milk.",
+        "fa": "باید شیر بیشتری بخریم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0013",
+    "word": "tea",
+    "meaning_fa": "چای",
+    "phonetic": "/tiː/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "Would you like a cup of hot tea?",
+        "fa": "یک فنجان چای داغ میل دارید؟"
+      },
+      {
+        "en": "Persian tea smells wonderful.",
+        "fa": "چای ایرانی عطر فوق‌العاده‌ای دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0014",
+    "word": "apple",
+    "meaning_fa": "سیب",
+    "phonetic": "/ˈæpəl/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "She put a red apple in her bag.",
+        "fa": "او یک سیب قرمز در کیفش گذاشت."
+      },
+      {
+        "en": "An apple a day is a healthy snack.",
+        "fa": "روزی یک سیب میان‌وعده سالمی است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0015",
+    "word": "food",
+    "meaning_fa": "غذا، خوراک",
+    "phonetic": "/fuːd/",
+    "pos_fa": "اسم",
+    "category": "food",
+    "examples": [
+      {
+        "en": "The food at this restaurant is delicious.",
+        "fa": "غذای این رستوران خوشمزه است."
+      },
+      {
+        "en": "Let's order some food tonight.",
+        "fa": "بیایید امشب غذا سفارش دهیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0016",
+    "word": "morning",
+    "meaning_fa": "صبح",
+    "phonetic": "/ˈmɔːrnɪŋ/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "I jog in the park every morning.",
+        "fa": "من هر صبح در پارک می‌دوم."
+      },
+      {
+        "en": "Good morning, did you sleep well?",
+        "fa": "صبح بخیر، خوب خوابیدی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0017",
+    "word": "evening",
+    "meaning_fa": "عصر، غروب",
+    "phonetic": "/ˈiːvnɪŋ/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "We usually watch a film in the evening.",
+        "fa": "معمولاً عصرها فیلم می‌بینیم."
+      },
+      {
+        "en": "The sky turns pink in the evening.",
+        "fa": "آسمان در غروب صورتی می‌شود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0018",
+    "word": "night",
+    "meaning_fa": "شب",
+    "phonetic": "/naɪt/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "The stars shine brightly at night.",
+        "fa": "ستاره‌ها در شب درخشان می‌تابند."
+      },
+      {
+        "en": "Good night and sweet dreams.",
+        "fa": "شب بخیر و خواب‌های شیرین ببینی."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0019",
+    "word": "today",
+    "meaning_fa": "امروز",
+    "phonetic": "/təˈdeɪ/",
+    "pos_fa": "قید",
+    "category": "time",
+    "examples": [
+      {
+        "en": "Today is a great day to learn.",
+        "fa": "امروز روز خوبی برای یادگیری است."
+      },
+      {
+        "en": "I have two meetings today.",
+        "fa": "امروز دو جلسه دارم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0020",
+    "word": "tomorrow",
+    "meaning_fa": "فردا",
+    "phonetic": "/təˈmɔːroʊ/",
+    "pos_fa": "قید",
+    "category": "time",
+    "examples": [
+      {
+        "en": "We will visit our uncle tomorrow.",
+        "fa": "فردا به دیدن عمویمان می‌رویم."
+      },
+      {
+        "en": "See you tomorrow morning!",
+        "fa": "فردا صبح می‌بینمت!"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0021",
+    "word": "yesterday",
+    "meaning_fa": "دیروز",
+    "phonetic": "/ˈjestərdeɪ/",
+    "pos_fa": "قید",
+    "category": "time",
+    "examples": [
+      {
+        "en": "It rained all day yesterday.",
+        "fa": "دیروز تمام روز باران بارید."
+      },
+      {
+        "en": "I finished that book yesterday.",
+        "fa": "دیروز آن کتاب را تمام کردم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0022",
+    "word": "week",
+    "meaning_fa": "هفته",
+    "phonetic": "/wiːk/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "There are seven days in a week.",
+        "fa": "یک هفته هفت روز دارد."
+      },
+      {
+        "en": "Next week we start our new course.",
+        "fa": "هفته آینده دوره جدیدمان را شروع می‌کنیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0023",
+    "word": "month",
+    "meaning_fa": "ماه",
+    "phonetic": "/mʌnθ/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "My birthday is next month.",
+        "fa": "تولدم ماه آینده است."
+      },
+      {
+        "en": "She stayed in Tabriz for a month.",
+        "fa": "او یک ماه در تبریز ماند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0024",
+    "word": "year",
+    "meaning_fa": "سال",
+    "phonetic": "/jɪr/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "I studied English for a year.",
+        "fa": "یک سال انگلیسی خواندم."
+      },
+      {
+        "en": "Happy New Year to everyone!",
+        "fa": "سال نو بر همه مبارک!"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0025",
+    "word": "time",
+    "meaning_fa": "زمان، وقت",
+    "phonetic": "/taɪm/",
+    "pos_fa": "اسم",
+    "category": "time",
+    "examples": [
+      {
+        "en": "What time does the bus arrive?",
+        "fa": "اتوبوس چه ساعتی می‌رسد؟"
+      },
+      {
+        "en": "Take your time and read carefully.",
+        "fa": "عجله نکن و با دقت بخوان."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0026",
+    "word": "clock",
+    "meaning_fa": "ساعت دیواری یا رومیزی",
+    "phonetic": "/klɑːk/",
+    "pos_fa": "اسم",
+    "category": "home",
+    "examples": [
+      {
+        "en": "The clock on the wall stopped at noon.",
+        "fa": "ساعت روی دیوار ظهر متوقف شد."
+      },
+      {
+        "en": "Set the alarm clock for seven.",
+        "fa": "ساعت زنگ‌دار را برای هفت تنظیم کن."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0027",
+    "word": "book",
+    "meaning_fa": "کتاب",
+    "phonetic": "/bʊk/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "I am reading a fascinating book.",
+        "fa": "دارم یک کتاب جذاب می‌خوانم."
+      },
+      {
+        "en": "Return the book to the library.",
+        "fa": "کتاب را به کتابخانه برگردان."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0028",
+    "word": "pen",
+    "meaning_fa": "خودکار",
+    "phonetic": "/pen/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Can I borrow your blue pen?",
+        "fa": "می‌توانم خودکار آبی‌ات را قرض بگیرم؟"
+      },
+      {
+        "en": "He signed the paper with a black pen.",
+        "fa": "او برگه را با خودکار مشکی امضا کرد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0029",
+    "word": "paper",
+    "meaning_fa": "کاغذ، برگه",
+    "phonetic": "/ˈpeɪpər/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Write your name on this sheet of paper.",
+        "fa": "نامت را روی این برگه کاغذ بنویس."
+      },
+      {
+        "en": "The printer needs more paper.",
+        "fa": "چاپگر به کاغذ بیشتری نیاز دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0030",
+    "word": "school",
+    "meaning_fa": "مدرسه",
+    "phonetic": "/skuːl/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "The children walk to school together.",
+        "fa": "بچه‌ها با هم پیاده به مدرسه می‌روند."
+      },
+      {
+        "en": "School starts at eight o'clock.",
+        "fa": "مدرسه ساعت هشت شروع می‌شود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0031",
+    "word": "teacher",
+    "meaning_fa": "معلم، آموزگار",
+    "phonetic": "/ˈtiːtʃər/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Our English teacher explains clearly.",
+        "fa": "معلم انگلیسی ما با وضوح توضیح می‌دهد."
+      },
+      {
+        "en": "She wants to become a teacher.",
+        "fa": "او می‌خواهد معلم شود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0032",
+    "word": "student",
+    "meaning_fa": "دانش‌آموز، دانشجو",
+    "phonetic": "/ˈstuːdənt/",
+    "pos_fa": "اسم",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Every student received a workbook.",
+        "fa": "هر دانش‌آموز یک کتاب کار دریافت کرد."
+      },
+      {
+        "en": "He is a medical student in Tehran.",
+        "fa": "او دانشجوی پزشکی در تهران است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0033",
+    "word": "work",
+    "meaning_fa": "کار کردن، کار",
+    "phonetic": "/wɜːrk/",
+    "pos_fa": "فعل / اسم",
+    "category": "work",
+    "examples": [
+      {
+        "en": "I work from nine to five.",
+        "fa": "از ساعت نه تا پنج کار می‌کنم."
+      },
+      {
+        "en": "She has a lot of work today.",
+        "fa": "او امروز کار زیادی دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0034",
+    "word": "play",
+    "meaning_fa": "بازی کردن، نواختن",
+    "phonetic": "/pleɪ/",
+    "pos_fa": "فعل",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Kids love to play football outside.",
+        "fa": "بچه‌ها دوست دارند بیرون فوتبال بازی کنند."
+      },
+      {
+        "en": "He can play the piano well.",
+        "fa": "او می‌تواند پیانو را خوب بنوازد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0035",
+    "word": "read",
+    "meaning_fa": "خواندن، مطالعه کردن",
+    "phonetic": "/riːd/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "I read twenty pages every evening.",
+        "fa": "هر عصر بیست صفحه مطالعه می‌کنم."
+      },
+      {
+        "en": "Please read the instructions first.",
+        "fa": "لطفاً اول دستورالعمل را بخوان."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0036",
+    "word": "write",
+    "meaning_fa": "نوشتن",
+    "phonetic": "/raɪt/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "Write a short message to your sister.",
+        "fa": "یک پیام کوتاه برای خواهرت بنویس."
+      },
+      {
+        "en": "She writes notes in her diary.",
+        "fa": "او در دفترچه خاطراتش یادداشت می‌نویسد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0037",
+    "word": "speak",
+    "meaning_fa": "صحبت کردن، حرف زدن",
+    "phonetic": "/spiːk/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Do you speak English fluently?",
+        "fa": "آیا انگلیسی را روان صحبت می‌کنی؟"
+      },
+      {
+        "en": "Please speak a little more slowly.",
+        "fa": "لطفاً کمی آهسته‌تر صحبت کنید."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0038",
+    "word": "listen",
+    "meaning_fa": "گوش دادن",
+    "phonetic": "/ˈlɪsən/",
+    "pos_fa": "فعل",
+    "category": "communication",
+    "examples": [
+      {
+        "en": "Listen carefully to the pronunciation.",
+        "fa": "با دقت به تلفظ گوش بده."
+      },
+      {
+        "en": "I listen to podcasts on the bus.",
+        "fa": "در اتوبوس به پادکست گوش می‌دهم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0039",
+    "word": "walk",
+    "meaning_fa": "راه رفتن، پیاده‌روی کردن",
+    "phonetic": "/wɔːk/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Let's walk along the river.",
+        "fa": "بیایید کنار رودخانه پیاده‌روی کنیم."
+      },
+      {
+        "en": "He walks to the office every day.",
+        "fa": "او هر روز پیاده به دفتر می‌رود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0040",
+    "word": "run",
+    "meaning_fa": "دویدن",
+    "phonetic": "/rʌn/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "We have to run to catch the train.",
+        "fa": "باید بدویم تا به قطار برسیم."
+      },
+      {
+        "en": "She runs five kilometers on Fridays.",
+        "fa": "او جمعه‌ها پنج کیلومتر می‌دود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0041",
+    "word": "sleep",
+    "meaning_fa": "خوابیدن",
+    "phonetic": "/sliːp/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Adults need enough sleep each night.",
+        "fa": "بزرگسالان هر شب به خواب کافی نیاز دارند."
+      },
+      {
+        "en": "The baby is sleeping peacefully.",
+        "fa": "نوزاد با آرامش خوابیده است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0042",
+    "word": "wake",
+    "meaning_fa": "بیدار شدن، بیدار کردن",
+    "phonetic": "/weɪk/",
+    "pos_fa": "فعل",
+    "category": "health",
+    "examples": [
+      {
+        "en": "I usually wake up at six thirty.",
+        "fa": "معمولاً ساعت شش و نیم بیدار می‌شوم."
+      },
+      {
+        "en": "Don't wake him up yet.",
+        "fa": "هنوز او را بیدار نکن."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0043",
+    "word": "eat",
+    "meaning_fa": "خوردن",
+    "phonetic": "/iːt/",
+    "pos_fa": "فعل",
+    "category": "food",
+    "examples": [
+      {
+        "en": "We eat dinner together at eight.",
+        "fa": "ساعت هشت با هم شام می‌خوریم."
+      },
+      {
+        "en": "Remember to eat your vegetables.",
+        "fa": "یادَت باشد سبزیجاتت را بخوری."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0044",
+    "word": "drink",
+    "meaning_fa": "نوشیدن",
+    "phonetic": "/drɪŋk/",
+    "pos_fa": "فعل",
+    "category": "food",
+    "examples": [
+      {
+        "en": "I drink coffee only in the morning.",
+        "fa": "من فقط صبح‌ها قهوه می‌نوشم."
+      },
+      {
+        "en": "He drank a cup of green tea.",
+        "fa": "او یک فنجان چای سبز نوشید."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0045",
+    "word": "cook",
+    "meaning_fa": "آشپزی کردن، پختن",
+    "phonetic": "/kʊk/",
+    "pos_fa": "فعل",
+    "category": "food",
+    "examples": [
+      {
+        "en": "My mother loves to cook traditional dishes.",
+        "fa": "مادرم عاشق پختن غذاهای سنتی است."
+      },
+      {
+        "en": "Tonight I will cook pasta.",
+        "fa": "امشب پاستا درست می‌کنم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0046",
+    "word": "buy",
+    "meaning_fa": "خریدن",
+    "phonetic": "/baɪ/",
+    "pos_fa": "فعل",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "I want to buy a new pair of shoes.",
+        "fa": "می‌خواهم یک جفت کفش جدید بخرم."
+      },
+      {
+        "en": "Where did you buy this jacket?",
+        "fa": "این کاپشن را از کجا خریدی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0047",
+    "word": "open",
+    "meaning_fa": "باز کردن، باز",
+    "phonetic": "/ˈoʊpən/",
+    "pos_fa": "فعل / صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The shop opens at nine sharp.",
+        "fa": "مغازه رأس ساعت نه باز می‌شود."
+      },
+      {
+        "en": "Please keep the gate open.",
+        "fa": "لطفاً دروازه را باز نگه دار."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0048",
+    "word": "close",
+    "meaning_fa": "بستن، نزدیک",
+    "phonetic": "/kloʊz/",
+    "pos_fa": "فعل / صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Close your eyes and relax.",
+        "fa": "چشم‌هایت را ببند و آرام باش."
+      },
+      {
+        "en": "The library closes early on Thursdays.",
+        "fa": "کتابخانه پنج‌شنبه‌ها زود تعطیل می‌شود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0049",
+    "word": "help",
+    "meaning_fa": "کمک کردن، یاری",
+    "phonetic": "/help/",
+    "pos_fa": "فعل / اسم",
+    "category": "society",
+    "examples": [
+      {
+        "en": "Thank you for helping me carry this.",
+        "fa": "ممنون که در حمل این به من کمک کردی."
+      },
+      {
+        "en": "Can I help you find something?",
+        "fa": "می‌توانم کمکتان کنم چیزی پیدا کنید؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0050",
+    "word": "know",
+    "meaning_fa": "دانستن، شناختن",
+    "phonetic": "/noʊ/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "I know the answer to this question.",
+        "fa": "پاسخ این سؤال را می‌دانم."
+      },
+      {
+        "en": "Do you know Sara's brother?",
+        "fa": "آیا برادر سارا را می‌شناسی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0051",
+    "word": "learn",
+    "meaning_fa": "یاد گرفتن، آموختن",
+    "phonetic": "/lɜːrn/",
+    "pos_fa": "فعل",
+    "category": "education",
+    "examples": [
+      {
+        "en": "I learn five new words every day.",
+        "fa": "هر روز پنج واژه جدید یاد می‌گیرم."
+      },
+      {
+        "en": "She wants to learn how to swim.",
+        "fa": "او می‌خواهد شنا کردن یاد بگیرد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0052",
+    "word": "love",
+    "meaning_fa": "دوست داشتن، عشق",
+    "phonetic": "/lʌv/",
+    "pos_fa": "فعل / اسم",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "I love listening to calm music.",
+        "fa": "عاشق گوش دادن به موسیقی آرام هستم."
+      },
+      {
+        "en": "Their love for travel inspired us.",
+        "fa": "علاقه آن‌ها به سفر به ما الهام داد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0053",
+    "word": "like",
+    "meaning_fa": "دوست داشتن، پسندیدن",
+    "phonetic": "/laɪk/",
+    "pos_fa": "فعل",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "Do you like spicy food?",
+        "fa": "آیا غذای تند دوست داری؟"
+      },
+      {
+        "en": "I really like your new haircut.",
+        "fa": "مدل موی جدیدت را واقعاً دوست دارم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0054",
+    "word": "want",
+    "meaning_fa": "خواستن",
+    "phonetic": "/wɑːnt/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "I want to visit Isfahan in spring.",
+        "fa": "می‌خواهم در بهار به اصفهان سفر کنم."
+      },
+      {
+        "en": "Do you want more rice?",
+        "fa": "برنج بیشتری می‌خواهی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0055",
+    "word": "need",
+    "meaning_fa": "نیاز داشتن، لازم داشتن",
+    "phonetic": "/niːd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We need a map to find the museum.",
+        "fa": "برای پیدا کردن موزه به نقشه نیاز داریم."
+      },
+      {
+        "en": "You need to rest after that long trip.",
+        "fa": "بعد از آن سفر طولانی باید استراحت کنی."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0056",
+    "word": "live",
+    "meaning_fa": "زندگی کردن",
+    "phonetic": "/lɪv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "They live in a quiet neighborhood.",
+        "fa": "آن‌ها در محله‌ای آرام زندگی می‌کنند."
+      },
+      {
+        "en": "Where do you live right now?",
+        "fa": "الان کجا زندگی می‌کنی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0057",
+    "word": "come",
+    "meaning_fa": "آمدن",
+    "phonetic": "/kʌm/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Please come inside before it rains.",
+        "fa": "لطفاً قبل از بارش باران داخل بیا."
+      },
+      {
+        "en": "Are you coming to the party?",
+        "fa": "آیا به مهمانی می‌آیی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0058",
+    "word": "give",
+    "meaning_fa": "دادن، هدیه دادن",
+    "phonetic": "/ɡɪv/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Give me a call when you arrive.",
+        "fa": "وقتی رسیدی به من زنگ بزن."
+      },
+      {
+        "en": "He gave her a lovely bouquet.",
+        "fa": "او یک دسته گل زیبا به او داد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0059",
+    "word": "take",
+    "meaning_fa": "بردن، گرفتن",
+    "phonetic": "/teɪk/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Take an umbrella with you today.",
+        "fa": "امروز یک چتر با خودت ببر."
+      },
+      {
+        "en": "It takes twenty minutes by metro.",
+        "fa": "با مترو بیست دقیقه طول می‌کشد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0060",
+    "word": "find",
+    "meaning_fa": "پیدا کردن، یافتن",
+    "phonetic": "/faɪnd/",
+    "pos_fa": "فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "I can't find my phone charger.",
+        "fa": "شارژر گوشی‌ام را پیدا نمی‌کنم."
+      },
+      {
+        "en": "She finally found her lost ring.",
+        "fa": "او سرانجام انگشتر گمشده‌اش را پیدا کرد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0061",
+    "word": "happy",
+    "meaning_fa": "خوشحال، شاد",
+    "phonetic": "/ˈhæpi/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "She looked very happy with the news.",
+        "fa": "او از این خبر بسیار خوشحال به نظر می‌رسید."
+      },
+      {
+        "en": "Music makes me feel happy.",
+        "fa": "موسیقی باعث می‌شود احساس شادی کنم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0062",
+    "word": "sad",
+    "meaning_fa": "ناراحت، غمگین",
+    "phonetic": "/sæd/",
+    "pos_fa": "صفت",
+    "category": "emotion",
+    "examples": [
+      {
+        "en": "That movie had a sad ending.",
+        "fa": "آن فیلم پایان غمگینی داشت."
+      },
+      {
+        "en": "He felt sad when his friend moved away.",
+        "fa": "وقتی دوستش نقل مکان کرد، غمگین شد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0063",
+    "word": "big",
+    "meaning_fa": "بزرگ",
+    "phonetic": "/bɪɡ/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "They have a big dog named Max.",
+        "fa": "آن‌ها یک سگ بزرگ به نام مکس دارند."
+      },
+      {
+        "en": "This bag is too big for one hand.",
+        "fa": "این کیف برای یک دست بیش از حد بزرگ است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0064",
+    "word": "small",
+    "meaning_fa": "کوچک",
+    "phonetic": "/smɔːl/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "We live in a small cozy apartment.",
+        "fa": "ما در آپارتمان کوچک و دنجی زندگی می‌کنیم."
+      },
+      {
+        "en": "He made a small mistake on the form.",
+        "fa": "او اشتباه کوچکی در فرم مرتکب شد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0065",
+    "word": "good",
+    "meaning_fa": "خوب",
+    "phonetic": "/ɡʊd/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "That is a very good idea!",
+        "fa": "آن ایده بسیار خوبی است!"
+      },
+      {
+        "en": "She is good at solving puzzles.",
+        "fa": "او در حل معماها مهارت دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0066",
+    "word": "bad",
+    "meaning_fa": "بد",
+    "phonetic": "/bæd/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Bad weather delayed our flight.",
+        "fa": "آب‌وهوای بد پرواز ما را به تأخیر انداخت."
+      },
+      {
+        "en": "Too much sugar is bad for your teeth.",
+        "fa": "قند زیاد برای دندان‌هایت مضر است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0067",
+    "word": "hot",
+    "meaning_fa": "داغ، گرم",
+    "phonetic": "/hɑːt/",
+    "pos_fa": "صفت",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "Be careful, the soup is very hot.",
+        "fa": "مراقب باش، سوپ خیلی داغ است."
+      },
+      {
+        "en": "July is usually hot in southern cities.",
+        "fa": "تیرماه در شهرهای جنوبی معمولاً گرم است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0068",
+    "word": "cold",
+    "meaning_fa": "سرد",
+    "phonetic": "/koʊld/",
+    "pos_fa": "صفت",
+    "category": "weather",
+    "examples": [
+      {
+        "en": "Wear a coat because it is cold outside.",
+        "fa": "پالتو بپوش چون بیرون سرد است."
+      },
+      {
+        "en": "I prefer cold water after exercise.",
+        "fa": "بعد از ورزش آب سرد را ترجیح می‌دهم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0069",
+    "word": "fast",
+    "meaning_fa": "سریع، تند",
+    "phonetic": "/fæst/",
+    "pos_fa": "صفت / قید",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "This internet connection is very fast.",
+        "fa": "این اتصال اینترنت بسیار سریع است."
+      },
+      {
+        "en": "Don't drive too fast on wet roads.",
+        "fa": "در جاده‌های خیس خیلی تند رانندگی نکن."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0070",
+    "word": "slow",
+    "meaning_fa": "کند، آهسته",
+    "phonetic": "/sloʊ/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "Traffic is slow every evening here.",
+        "fa": "ترافیک این‌جا هر عصر کند است."
+      },
+      {
+        "en": "The turtle is a slow animal.",
+        "fa": "لاک‌پشت حیوان کندی است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0071",
+    "word": "new",
+    "meaning_fa": "جدید، نو",
+    "phonetic": "/nuː/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "I started a new job last Monday.",
+        "fa": "دوشنبه گذشته کار جدیدی را شروع کردم."
+      },
+      {
+        "en": "She bought a new notebook for class.",
+        "fa": "او یک دفتر نو برای کلاس خرید."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0072",
+    "word": "old",
+    "meaning_fa": "قدیمی، پیر",
+    "phonetic": "/oʊld/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "This bridge is over two hundred years old.",
+        "fa": "این پل بیش از دویست سال قدمت دارد."
+      },
+      {
+        "en": "We donated our old clothes.",
+        "fa": "لباس‌های قدیمی‌مان را اهدا کردیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0073",
+    "word": "clean",
+    "meaning_fa": "تمیز، پاکیزه",
+    "phonetic": "/kliːn/",
+    "pos_fa": "صفت / فعل",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The kitchen looks spotless and clean.",
+        "fa": "آشپزخانه کاملاً تمیز و مرتب به نظر می‌رسد."
+      },
+      {
+        "en": "Please wash your hands with clean water.",
+        "fa": "لطفاً دست‌هایت را با آب تمیز بشوی."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0074",
+    "word": "easy",
+    "meaning_fa": "آسان، ساده",
+    "phonetic": "/ˈiːzi/",
+    "pos_fa": "صفت",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The first lesson was quite easy.",
+        "fa": "درس اول کاملاً آسان بود."
+      },
+      {
+        "en": "This recipe is easy to follow.",
+        "fa": "پیروی از این دستور پخت ساده است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0075",
+    "word": "hard",
+    "meaning_fa": "سخت، دشوار",
+    "phonetic": "/hɑːrd/",
+    "pos_fa": "صفت / قید",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "The math exam was really hard.",
+        "fa": "امتحان ریاضی واقعاً سخت بود."
+      },
+      {
+        "en": "She works hard to reach her goals.",
+        "fa": "او سخت تلاش می‌کند تا به اهدافش برسد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0076",
+    "word": "city",
+    "meaning_fa": "شهر",
+    "phonetic": "/ˈsɪti/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Mashhad is a large and historic city.",
+        "fa": "مشهد شهری بزرگ و تاریخی است."
+      },
+      {
+        "en": "The city center is lively at night.",
+        "fa": "مرکز شهر در شب پرجنب‌وجوش است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0077",
+    "word": "street",
+    "meaning_fa": "خیابان",
+    "phonetic": "/striːt/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Look both ways before crossing the street.",
+        "fa": "قبل از عبور از خیابان هر دو طرف را نگاه کن."
+      },
+      {
+        "en": "Our cafe is on the next street.",
+        "fa": "کافه ما در خیابان بعدی است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0078",
+    "word": "car",
+    "meaning_fa": "خودرو، ماشین",
+    "phonetic": "/kɑːr/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "He parked his car near the entrance.",
+        "fa": "او ماشینش را نزدیک ورودی پارک کرد."
+      },
+      {
+        "en": "Electric cars are becoming popular.",
+        "fa": "خودروهای برقی محبوب‌تر می‌شوند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0079",
+    "word": "bus",
+    "meaning_fa": "اتوبوس",
+    "phonetic": "/bʌs/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "The bus arrives every ten minutes.",
+        "fa": "اتوبوس هر ده دقیقه می‌رسد."
+      },
+      {
+        "en": "I take the bus to university.",
+        "fa": "با اتوبوس به دانشگاه می‌روم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0080",
+    "word": "train",
+    "meaning_fa": "قطار",
+    "phonetic": "/treɪn/",
+    "pos_fa": "اسم",
+    "category": "travel",
+    "examples": [
+      {
+        "en": "Traveling by train is very relaxing.",
+        "fa": "سفر با قطار بسیار آرامش‌بخش است."
+      },
+      {
+        "en": "The train leaves at six in the morning.",
+        "fa": "قطار ساعت شش صبح حرکت می‌کند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0081",
+    "word": "money",
+    "meaning_fa": "پول",
+    "phonetic": "/ˈmʌni/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "Save some money every month.",
+        "fa": "هر ماه مقداری پول پس‌انداز کن."
+      },
+      {
+        "en": "She didn't have enough money for the ticket.",
+        "fa": "او پول کافی برای بلیت نداشت."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0082",
+    "word": "price",
+    "meaning_fa": "قیمت، بها",
+    "phonetic": "/praɪs/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "What is the price of this laptop?",
+        "fa": "قیمت این لپ‌تاپ چقدر است؟"
+      },
+      {
+        "en": "The price includes tax and delivery.",
+        "fa": "قیمت شامل مالیات و ارسال است."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0083",
+    "word": "shop",
+    "meaning_fa": "مغازه، فروشگاه",
+    "phonetic": "/ʃɑːp/",
+    "pos_fa": "اسم",
+    "category": "shopping",
+    "examples": [
+      {
+        "en": "There is a flower shop on the corner.",
+        "fa": "یک گلفروشی سر کوچه هست."
+      },
+      {
+        "en": "I went to the shop for fresh fruit.",
+        "fa": "برای میوه تازه به مغازه رفتم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0084",
+    "word": "phone",
+    "meaning_fa": "تلفن، گوشی",
+    "phonetic": "/foʊn/",
+    "pos_fa": "اسم",
+    "category": "technology",
+    "examples": [
+      {
+        "en": "My phone battery is almost empty.",
+        "fa": "باتری گوشی‌ام تقریباً تمام شده است."
+      },
+      {
+        "en": "Please leave your phone number here.",
+        "fa": "لطفاً شماره تلفنتان را اینجا بگذارید."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0085",
+    "word": "music",
+    "meaning_fa": "موسیقی",
+    "phonetic": "/ˈmjuːzɪk/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Soft music helps me focus while studying.",
+        "fa": "موسیقی ملایم موقع مطالعه تمرکزم را بیشتر می‌کند."
+      },
+      {
+        "en": "What kind of music do you enjoy?",
+        "fa": "چه نوع موسیقی‌ای دوست داری؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0086",
+    "word": "movie",
+    "meaning_fa": "فیلم سینمایی",
+    "phonetic": "/ˈmuːvi/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "We watched a comedy movie last night.",
+        "fa": "دیشب یک فیلم کمدی دیدیم."
+      },
+      {
+        "en": "Let's go to the cinema for the new movie.",
+        "fa": "بیایید برای دیدن فیلم جدید به سینما برویم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0087",
+    "word": "game",
+    "meaning_fa": "بازی، مسابقه",
+    "phonetic": "/ɡeɪm/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Chess is a classic board game.",
+        "fa": "شطرنج یک بازی رومیزی کلاسیک است."
+      },
+      {
+        "en": "Did you watch the football game?",
+        "fa": "مسابقه فوتبال را تماشا کردی؟"
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0088",
+    "word": "color",
+    "meaning_fa": "رنگ",
+    "phonetic": "/ˈkʌlər/",
+    "pos_fa": "اسم",
+    "category": "hobby",
+    "examples": [
+      {
+        "en": "Blue is my favorite color.",
+        "fa": "آبی رنگ مورد علاقه من است."
+      },
+      {
+        "en": "This shirt comes in three colors.",
+        "fa": "این پیراهن در سه رنگ عرضه می‌شود."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0089",
+    "word": "sun",
+    "meaning_fa": "خورشید، آفتاب",
+    "phonetic": "/sʌn/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "The sun rises early in summer.",
+        "fa": "خورشید در تابستان زود طلوع می‌کند."
+      },
+      {
+        "en": "Let's sit in the sun for a while.",
+        "fa": "بیایید کمی زیر آفتاب بنشینیم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0090",
+    "word": "rain",
+    "meaning_fa": "باران",
+    "phonetic": "/reɪn/",
+    "pos_fa": "اسم / فعل",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "The sound of rain helps me sleep.",
+        "fa": "صدای باران به من کمک می‌کند بخوابم."
+      },
+      {
+        "en": "It might rain later this afternoon.",
+        "fa": "ممکن است امروز عصر باران ببارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0091",
+    "word": "tree",
+    "meaning_fa": "درخت",
+    "phonetic": "/triː/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "A tall walnut tree grows in our yard.",
+        "fa": "یک درخت گردوی بلند در حیاط ما رشد می‌کند."
+      },
+      {
+        "en": "Birds are singing in the trees.",
+        "fa": "پرندگان روی درخت‌ها آواز می‌خوانند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0092",
+    "word": "flower",
+    "meaning_fa": "گل",
+    "phonetic": "/ˈflaʊər/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "She put fresh flowers in a glass vase.",
+        "fa": "او گل‌های تازه را در گلدان شیشه‌ای گذاشت."
+      },
+      {
+        "en": "Every flower needs sunlight and water.",
+        "fa": "هر گلی به نور خورشید و آب نیاز دارد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0093",
+    "word": "dog",
+    "meaning_fa": "سگ",
+    "phonetic": "/dɔːɡ/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "The dog waited patiently by the gate.",
+        "fa": "سگ با صبر کنار دروازه منتظر ماند."
+      },
+      {
+        "en": "She takes her dog for a walk daily.",
+        "fa": "او هر روز سگش را برای پیاده‌روی می‌برد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0094",
+    "word": "cat",
+    "meaning_fa": "گربه",
+    "phonetic": "/kæt/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "Our white cat loves sleeping on the sofa.",
+        "fa": "گربه سفید ما عاشق خوابیدن روی مبل است."
+      },
+      {
+        "en": "The cat jumped onto the balcony.",
+        "fa": "گربه روی بالکن پرید."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0095",
+    "word": "bird",
+    "meaning_fa": "پرنده",
+    "phonetic": "/bɜːrd/",
+    "pos_fa": "اسم",
+    "category": "nature",
+    "examples": [
+      {
+        "en": "A blue bird landed on the branch.",
+        "fa": "یک پرنده آبی روی شاخه نشست."
+      },
+      {
+        "en": "Many birds migrate before winter.",
+        "fa": "بسیاری از پرندگان قبل از زمستان مهاجرت می‌کنند."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0096",
+    "word": "hand",
+    "meaning_fa": "دست",
+    "phonetic": "/hænd/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Raise your hand if you have a question.",
+        "fa": "اگر سؤالی داری دستت را بالا ببر."
+      },
+      {
+        "en": "He held the baby's small hand.",
+        "fa": "او دست کوچک نوزاد را گرفت."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0097",
+    "word": "eye",
+    "meaning_fa": "چشم",
+    "phonetic": "/aɪ/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Her brown eyes sparkled with joy.",
+        "fa": "چشم‌های قهوه‌ای او از شادی می‌درخشید."
+      },
+      {
+        "en": "Rest your eyes away from the screen.",
+        "fa": "به چشم‌هایت دور از صفحه‌نمایش استراحت بده."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0098",
+    "word": "head",
+    "meaning_fa": "سر",
+    "phonetic": "/hed/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "He wore a helmet to protect his head.",
+        "fa": "او برای محافظت از سرش کلاه ایمنی گذاشت."
+      },
+      {
+        "en": "She nodded her head in agreement.",
+        "fa": "او به نشانه موافقت سرش را تکان داد."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0099",
+    "word": "heart",
+    "meaning_fa": "قلب، دل",
+    "phonetic": "/hɑːrt/",
+    "pos_fa": "اسم",
+    "category": "health",
+    "examples": [
+      {
+        "en": "Exercise keeps your heart strong.",
+        "fa": "ورزش قلبت را قوی نگه می‌دارد."
+      },
+      {
+        "en": "Thank you from the bottom of my heart.",
+        "fa": "از ته دل از تو ممنونم."
+      }
+    ],
+    "level": "A1"
+  },
+  {
+    "id": "a1_0100",
+    "word": "name",
+    "meaning_fa": "نام، اسم",
+    "phonetic": "/neɪm/",
+    "pos_fa": "اسم",
+    "category": "daily",
+    "examples": [
+      {
+        "en": "My name is Sara and I live in Yazd.",
+        "fa": "نام من سارا است و در یزد زندگی می‌کنم."
+      },
+      {
+        "en": "Please spell your last name for me.",
+        "fa": "لطفاً نام خانوادگی‌ات را برایم هجی کن."
+      }
+    ],
+    "level": "A1"
+  }
+]
