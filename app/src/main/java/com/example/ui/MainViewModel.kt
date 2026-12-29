@@ -28,11 +28,13 @@ import com.example.domain.TehranJalaliCalendar
 import com.example.domain.toFa
 import com.example.notifications.ReminderHealthSnapshot
 import com.example.tts.TtsState
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
@@ -118,7 +120,9 @@ class MainViewModel(
             reminderHealth = _reminderHealth.value,
             lastUndoWordId = _lastUndoWordId.value
         )
-    }.stateIn(
+    }.combine(_isSeeded) { state, ready ->
+        state.copy(isReady = ready)
+    }.flowOn(Dispatchers.Default).stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5_000),
         initialValue = MainUiState()
@@ -136,11 +140,11 @@ class MainViewModel(
                 dailyTarget = prefs.dailyNewWords,
                 startingLevel = prefs.startingLevel
             )
+            _isSeeded.value = true
             tts.checkAccentStatus(prefs.ttsAccent)
             // Never overwrite an active schedule on ordinary restart
             reminderScheduler.ensureGlobalSchedule(prefs, forceRegenerate = false)
             _reminderHealth.value = reminderScheduler.getReminderHealth()
-            _isSeeded.value = true
         }
     }
 
