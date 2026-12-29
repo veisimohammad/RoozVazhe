@@ -24,7 +24,9 @@ sealed class TtsState(val labelFa: String) {
     data class EnglishVoiceUnavailable(val requestedAccent: TtsAccent) :
         TtsState("صدای ${requestedAccent.labelFa} روی دستگاه نصب نیست.")
     data class OfflineVoiceUnavailable(val requestedAccent: TtsAccent) :
-        TtsState("داده صوتی آفلاین برای ${requestedAccent.labelFa} نصب نیست.")
+        TtsState("صدای آفلاین ${requestedAccent.labelFa} در دسترس نیست؛ برای نصب یا انتخاب موتور TTS اقدام کنید.")
+    data class GenericEnglishAvailable(val requestedAccent: TtsAccent, val isOfflineReady: Boolean) :
+        TtsState(if (isOfflineReady) "صدای عمومی انگلیسی به‌صورت آفلاین آماده است؛ لهجه دقیق ${requestedAccent.labelFa} تأیید نشده." else "صدای عمومی انگلیسی در دسترس است، اما ممکن است به اینترنت نیاز داشته باشد؛ لهجه دقیق ${requestedAccent.labelFa} تأیید نشده.")
     data object EngineUnavailable :
         TtsState("موتور تبدیل متن به گفتار (TTS) در دسترس نیست.")
     data class PlaybackFailed(val reasonFa: String) : TtsState(reasonFa)
@@ -131,15 +133,25 @@ class PronunciationManager(private val context: Context) : TextToSpeech.OnInitLi
             // Stop any overlapping audio before starting new utterance
             engine.stop()
             val locale = Locale.forLanguageTag(accent.languageTag)
-            val matchingOffline = findBestVoice(engine, locale, requireOffline = true)
-            val matchingAny = findBestVoice(engine, locale, requireOffline = false)
-            if (matchingOffline != null) {
-                engine.voice = matchingOffline
-            } else if (matchingAny != null) {
-                engine.voice = matchingAny
-                _ttsState.value = TtsState.OfflineVoiceUnavailable(accent)
-            } else {
-                engine.language = locale
+            val exactOffline = findBestVoice(engine, locale, requireOffline = true)
+            val genericOffline = findGenericEnglishVoice(engine, requireOffline = true)
+            val exactAny = findBestVoice(engine, locale, requireOffline = false)
+            val genericAny = findGenericEnglishVoice(engine, requireOffline = false)
+            when {
+                exactOffline != null -> engine.voice = exactOffline
+                genericOffline != null -> {
+                    engine.voice = genericOffline
+                    _ttsState.value = TtsState.GenericEnglishAvailable(accent, isOfflineReady = true)
+                }
+                exactAny != null -> {
+                    engine.voice = exactAny
+                    _ttsState.value = TtsState.OfflineVoiceUnavailable(accent)
+                }
+                genericAny != null -> {
+                    engine.voice = genericAny
+                    _ttsState.value = TtsState.GenericEnglishAvailable(accent, isOfflineReady = false)
+                }
+                else -> engine.language = locale
             }
             engine.setSpeechRate(speed.rate)
             engine.setPitch(1.0f)
@@ -164,10 +176,14 @@ class PronunciationManager(private val context: Context) : TextToSpeech.OnInitLi
     }
 
     fun openInstallVoiceData() {
-        val intent = Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).apply {
+        val settingsIntent = Intent(TextToSpeech.Engine.ACTION_TTS_SETTINGS).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
-        runCatching { appContext.startActivity(intent) }
+        val installIntent = Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        val openedSettings = runCatching { appContext.startActivity(settingsIntent) }.isSuccess
+        if (!openedSettings) runCatching { appContext.startActivity(installIntent) }
     }
 
     fun shutdown() {
@@ -182,26 +198,48 @@ class PronunciationManager(private val context: Context) : TextToSpeech.OnInitLi
     private fun evaluateVoiceState(engine: TextToSpeech, accent: TtsAccent): TtsState {
         val locale = Locale.forLanguageTag(accent.languageTag)
         val langSupport = engine.isLanguageAvailable(locale)
-        if (langSupport == TextToSpeech.LANG_MISSING_DATA) {
-            return TtsState.OfflineVoiceUnavailable(accent)
-        }
         if (langSupport == TextToSpeech.LANG_NOT_SUPPORTED) {
             return TtsState.EnglishVoiceUnavailable(accent)
         }
-        // Strict check for exact requested accent (en-US vs en-GB) without silent substitution
-        val exactVoices = engine.voices.orEmpty().filter { v ->
-            v.locale.language.equals(locale.language, ignoreCase = true) &&
-                v.locale.country.equals(locale.country, ignoreCase = true)
+
+        val voices = engine.voices
+        val exactVoices = voices.orEmpty().filter { voice ->
+            voice.locale.language.equals(locale.language, ignoreCase = true) &&
+                voice.locale.country.equals(locale.country, ignoreCase = true)
         }
-        if (engine.voices != null && exactVoices.isEmpty()) {
-            return TtsState.EnglishVoiceUnavailable(accent)
+        val genericEnglishVoices = voices.orEmpty().filter { voice ->
+            voice.locale.language.equals("en", ignoreCase = true) &&
+                voice.locale.country.isBlank()
         }
-        val offlineAvailable = exactVoices.any { !it.isNetworkConnectionRequired }
-        return if (exactVoices.isEmpty() || offlineAvailable) {
-            TtsState.Ready(activeAccent = accent, isOfflineReady = true)
-        } else {
-            TtsState.OfflineVoiceUnavailable(accent)
+
+        if (exactVoices.any { !it.isNetworkConnectionRequired }) {
+            return TtsState.Ready(accent, isOfflineReady = true)
         }
+        if (genericEnglishVoices.any { !it.isNetworkConnectionRequired }) {
+            return TtsState.GenericEnglishAvailable(accent, isOfflineReady = true)
+        }
+        if (exactVoices.isNotEmpty()) {
+            return TtsState.OfflineVoiceUnavailable(accent)
+        }
+        if (genericEnglishVoices.isNotEmpty()) {
+            return TtsState.GenericEnglishAvailable(accent, isOfflineReady = false)
+        }
+        if (langSupport >= TextToSpeech.LANG_AVAILABLE) {
+            // The engine reports language support but exposes no matching Voice object.
+            // Ask the engine for the requested locale rather than rejecting playback.
+            return TtsState.Ready(accent, isOfflineReady = false)
+        }
+        return TtsState.OfflineVoiceUnavailable(accent)
+    }
+
+    private fun findGenericEnglishVoice(engine: TextToSpeech, requireOffline: Boolean): Voice? {
+        return engine.voices.orEmpty()
+            .filter { voice ->
+                voice.locale.language.equals("en", ignoreCase = true) &&
+                    voice.locale.country.isBlank() &&
+                    (!requireOffline || !voice.isNetworkConnectionRequired)
+            }
+            .maxByOrNull { it.quality }
     }
 
     private fun findBestVoice(
