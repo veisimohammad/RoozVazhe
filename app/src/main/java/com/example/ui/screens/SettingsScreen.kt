@@ -286,6 +286,27 @@ fun SettingsScreen(
                         color = if (ttsState is TtsState.Ready || ttsState is TtsState.Speaking)
                             MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error
                     )
+                    if (ttsState is TtsState.OfflineVoiceUnavailable ||
+                        ttsState is TtsState.EnglishVoiceUnavailable ||
+                        ttsState is TtsState.GenericEnglishAvailable
+                    ) {
+                        Text(
+                            when (ttsState) {
+                                is TtsState.OfflineVoiceUnavailable ->
+                                    "برای پخش بدون اینترنت، داده صوتی انگلیسی باید در موتور تبدیل متن به گفتار گوشی نصب باشد. وارد تنظیمات TTS شوید و صدای English (United States) را دانلود کنید؛ سپس به روزواژه برگردید."
+                                is TtsState.EnglishVoiceUnavailable ->
+                                    "موتور فعلی از زبان یا لهجه انتخاب‌شده پشتیبانی نمی‌کند. موتور پیش‌فرض و زبان‌های انگلیسی نصب‌شده را در تنظیمات TTS بررسی کنید."
+                                is TtsState.GenericEnglishAvailable ->
+                                    "صدای عمومی انگلیسی قابل استفاده است، اما تطابق دقیق لهجه انتخاب‌شده تضمین نشده است."
+                                else -> ""
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.error
+                        )
+                        OutlinedButton(onClick = onOpenInstallTts) {
+                            Text("راهنمای تنظیمات و نصب صدای TTS")
+                        }
+                    }
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(RoozDimens.xs)) {
                         TtsAccent.entries.forEach { accent ->
                             FilterChip(
@@ -305,7 +326,7 @@ fun SettingsScreen(
                         }
                     }
                     OutlinedButton(onClick = onOpenInstallTts) {
-                        Text("نصب یا بررسی داده‌های صوتی آفلاین")
+                        Text("باز کردن تنظیمات موتور TTS و داده‌های صوتی")
                     }
                 }
             }
