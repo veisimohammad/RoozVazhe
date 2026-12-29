@@ -9,16 +9,16 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material3.Card
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -69,15 +69,39 @@ fun AboutScreen(onBack: () -> Unit) {
                         modifier = Modifier.padding(RoozDimens.md),
                         verticalArrangement = Arrangement.spacedBy(RoozDimens.xs)
                     ) {
-                        Text("روزواژه (RoozVazhe)", style = ext.headlineEmphasized, color = MaterialTheme.colorScheme.primary)
                         Text(
-                            "نسخه ${BuildConfig.VERSION_NAME.toPersianDigits()}",
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                            "روزواژه (RoozVazhe)",
+                            style = ext.headlineEmphasized,
+                            color = MaterialTheme.colorScheme.primary
                         )
                         Text(
                             "برنامه کاملاً آفلاین برای یادگیری واژگان پرکاربرد انگلیسی (سطوح A1 تا B2) ویژه فارسی‌زبانان با تکرار فاصله‌دار، یادآور هوشمند و تلفظ صوتی.",
                             style = MaterialTheme.typography.bodyLarge
+                        )
+                    }
+                }
+
+                Card(modifier = Modifier.fillMaxWidth()) {
+                    Column(
+                        modifier = Modifier.padding(RoozDimens.md),
+                        verticalArrangement = Arrangement.spacedBy(RoozDimens.xs)
+                    ) {
+                        Text(
+                            "درباره سازنده",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.primary
+                        )
+                        Text(
+                            "مهندس محمد ویسی",
+                            style = ext.titleEmphasized
+                        )
+                        Text(
+                            "کارشناسی ارشد مهندسی الکترونیک",
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                        Text(
+                            "کارشناسی مهندسی نرم‌افزار",
+                            style = MaterialTheme.typography.bodyMedium
                         )
                     }
                 }
@@ -109,6 +133,16 @@ fun AboutScreen(onBack: () -> Unit) {
                         )
                     }
                 }
+
+                Text(
+                    "نسخه برنامه: ${BuildConfig.VERSION_NAME.toPersianDigits()}",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = RoozDimens.sm, bottom = RoozDimens.md),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = androidx.compose.ui.text.style.TextAlign.Center
+                )
             }
         }
     }
