@@ -11,17 +11,17 @@ import androidx.compose.ui.unit.sp
 import com.example.R
 
 val VazirmatnFontFamily = FontFamily(
-    Font(R.font.vazirmatn, FontWeight.Normal),
-    Font(R.font.vazirmatn, FontWeight.Medium),
-    Font(R.font.vazirmatn, FontWeight.SemiBold),
-    Font(R.font.vazirmatn, FontWeight.Bold)
+    Font(R.font.vazirmatn_regular, FontWeight.Normal),
+    Font(R.font.vazirmatn_medium, FontWeight.Medium),
+    Font(R.font.vazirmatn_semibold, FontWeight.SemiBold),
+    Font(R.font.vazirmatn_bold, FontWeight.Bold),
+    Font(R.font.vazirmatn_extrabold, FontWeight.ExtraBold)
 )
 
+// Roboto Flex is a single variable-font asset. Declare it once so Compose
+// does not treat the same file as four unrelated static font faces.
 val RobotoFlexFontFamily = FontFamily(
-    Font(R.font.roboto_flex, FontWeight.Normal),
-    Font(R.font.roboto_flex, FontWeight.Medium),
-    Font(R.font.roboto_flex, FontWeight.SemiBold),
-    Font(R.font.roboto_flex, FontWeight.Bold)
+    Font(R.font.roboto_flex, FontWeight.Normal)
 )
 
 /**
