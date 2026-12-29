@@ -176,7 +176,7 @@ class PronunciationManager(private val context: Context) : TextToSpeech.OnInitLi
     }
 
     fun openInstallVoiceData() {
-        val settingsIntent = Intent(TextToSpeech.Engine.ACTION_TTS_SETTINGS).apply {
+        val settingsIntent = Intent("com.android.settings.TTS_SETTINGS").apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         val installIntent = Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).apply {
