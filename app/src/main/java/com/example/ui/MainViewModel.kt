@@ -552,7 +552,8 @@ class MainViewModel(
 
     override fun onCleared() {
         super.onCleared()
-        tts.shutdown()
+        // PronunciationManager is owned by the Application-level AppContainer.
+        // Do not shut it down when this Activity-scoped ViewModel is cleared.
     }
 
     class Factory(private val container: AppContainer) : ViewModelProvider.Factory {
