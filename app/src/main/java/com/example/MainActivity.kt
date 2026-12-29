@@ -119,6 +119,37 @@ private fun RoozVazheRoot(
         scope.launch { snackbarHostState.showSnackbar(msg) }
     }
 
+    fun pronounce(text: String) {
+        viewModel.speakWord(text)
+        val state = viewModel.uiState.value.ttsState
+        val message = when (state) {
+            is com.example.tts.TtsState.OfflineVoiceUnavailable ->
+                "داده صوتی آفلاین نصب نیست؛ برای راهنمای نصب، تنظیمات TTS را باز کنید."
+            is com.example.tts.TtsState.EnglishVoiceUnavailable ->
+                "صدای انگلیسی انتخاب‌شده در موتور TTS موجود نیست؛ تنظیمات TTS را بررسی کنید."
+            is com.example.tts.TtsState.EngineUnavailable ->
+                "موتور تبدیل متن به گفتار در دسترس نیست؛ تنظیمات TTS را بررسی کنید."
+            is com.example.tts.TtsState.GenericEnglishAvailable ->
+                "صدای عمومی انگلیسی استفاده می‌شود؛ تطابق دقیق لهجه انتخاب‌شده تأیید نشده است."
+            else -> null
+        }
+        if (message != null) {
+            scope.launch {
+                val result = snackbarHostState.showSnackbar(
+                    message = message,
+                    actionLabel = "تنظیمات TTS",
+                    withDismissAction = true
+                )
+                if (result == androidx.compose.material3.SnackbarResult.ActionPerformed) {
+                    currentTab = AppTab.SETTINGS
+                    activeWordDetailId = null
+                    showLearningScreen = false
+                    showAboutScreen = false
+                }
+            }
+        }
+    }
+
     val notifPermissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { granted ->
@@ -252,7 +283,7 @@ private fun RoozVazheRoot(
                             WordDetailsScreen(
                                 word = detailWord,
                                 onBack = { activeWordDetailId = null },
-                                onPronounce = { viewModel.speakWord(it) },
+                                onPronounce = { pronounce(it) },
                                 onMarkLearned = { viewModel.markLearned(it) { showMessage("واژه به لیست یادگرفته‌شده اضافه شد.") } },
                                 onMarkAlreadyKnown = { viewModel.markAlreadyKnown(it) { showMessage("واژه به عنوان مسلط‌شده ثبت شد.") } },
                                 onSuspend = { viewModel.suspendWord(it) { showMessage("واژه معلق شد.") } },
@@ -275,7 +306,7 @@ private fun RoozVazheRoot(
                                 pendingWords = uiState.pendingWords,
                                 lastUndoWordId = uiState.lastUndoWordId,
                                 onBack = { showLearningScreen = false },
-                                onPronounce = { viewModel.speakWord(it) },
+                                onPronounce = { pronounce(it) },
                                 onMarkLearned = { viewModel.markLearned(it) },
                                 onMarkAlreadyKnown = { viewModel.markAlreadyKnown(it) },
                                 onSuspend = { viewModel.suspendWord(it) },
@@ -295,7 +326,7 @@ private fun RoozVazheRoot(
                                 onOpenWordDetail = { activeWordDetailId = it },
                                 onMarkLearned = { viewModel.markLearned(it) },
                                 onUndoLast = { viewModel.undoWordTransition(it) { showMessage(it) } },
-                                onPronounce = { viewModel.speakWord(it) },
+                                onPronounce = { pronounce(it) },
                                 onOpenReminderSettings = { currentTab = AppTab.SETTINGS }
                             )
                         }
@@ -307,7 +338,7 @@ private fun RoozVazheRoot(
                                 onToggleMode = { viewModel.toggleReviewMode(it) },
                                 onBuildSession = { lastId -> viewModel.buildReviewSession(lastWordId = lastId) },
                                 onRecordAnswer = { id, ok, mode, cb -> viewModel.recordReviewAnswer(id, ok, mode, cb) },
-                                onPronounce = { viewModel.speakWord(it) }
+                                onPronounce = { pronounce(it) }
                             )
                         }
 
@@ -315,7 +346,7 @@ private fun RoozVazheRoot(
                             WordListScreen(
                                 allWords = uiState.allWords,
                                 onOpenWordDetail = { activeWordDetailId = it },
-                                onPronounce = { viewModel.speakWord(it) },
+                                onPronounce = { pronounce(it) },
                                 onAddCustomWord = { en, fa, ph, pos, cat, lvl, ex, ok, err ->
                                     viewModel.addCustomWord(en, fa, ph, pos, cat, lvl, ex, ok, err)
                                 },
