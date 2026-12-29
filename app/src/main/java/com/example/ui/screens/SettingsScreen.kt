@@ -347,15 +347,11 @@ fun SettingsScreen(
                             )
                         }
                     }
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(RoozDimens.xs)) {
-                        AppColorTheme.entries.forEach { color ->
-                            FilterChip(
-                                selected = preferences.colorTheme == color,
-                                onClick = { onSetColorTheme(color) },
-                                label = { Text(color.labelFa) }
-                            )
-                        }
-                    }
+                    Text(
+                        "پالت رنگی Learna فعال است",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.primary
+                    )
                     SettingSwitchRow("رنگ پویا (Material You در اندروید ۱۲+)", preferences.dynamicColorEnabled, onSetDynamicColor)
 
                     Text("مقیاس کلی متن: ${(preferences.globalTextScale * 100).roundToInt().toFa()}٪", style = MaterialTheme.typography.bodySmall)
