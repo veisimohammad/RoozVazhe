@@ -108,7 +108,7 @@ fun buildAppTypography(globalScale: Float): Typography {
             fontFamily = VazirmatnFontFamily,
             fontWeight = FontWeight.Medium,
             fontSize = (15f * s).sp,
-            lineHeight = (22f * s).sp,
+            lineHeight = (23f * s).sp,
             letterSpacing = 0.sp
         ),
         bodyLarge = TextStyle(
@@ -121,15 +121,15 @@ fun buildAppTypography(globalScale: Float): Typography {
         bodyMedium = TextStyle(
             fontFamily = VazirmatnFontFamily,
             fontWeight = FontWeight.Normal,
-            fontSize = (14f * s).sp,
-            lineHeight = (22f * s).sp,
+            fontSize = (15f * s).sp,
+            lineHeight = (24f * s).sp,
             letterSpacing = 0.sp
         ),
         bodySmall = TextStyle(
             fontFamily = VazirmatnFontFamily,
             fontWeight = FontWeight.Normal,
-            fontSize = (12f * s).sp,
-            lineHeight = (18f * s).sp,
+            fontSize = (13f * s).sp,
+            lineHeight = (20f * s).sp,
             letterSpacing = 0.sp
         ),
         labelLarge = TextStyle(
@@ -142,15 +142,15 @@ fun buildAppTypography(globalScale: Float): Typography {
         labelMedium = TextStyle(
             fontFamily = VazirmatnFontFamily,
             fontWeight = FontWeight.Medium,
-            fontSize = (12f * s).sp,
-            lineHeight = (18f * s).sp,
+            fontSize = (13f * s).sp,
+            lineHeight = (19f * s).sp,
             letterSpacing = 0.sp
         ),
         labelSmall = TextStyle(
             fontFamily = VazirmatnFontFamily,
             fontWeight = FontWeight.Medium,
-            fontSize = (11f * s).sp,
-            lineHeight = (16f * s).sp,
+            fontSize = (12f * s).sp,
+            lineHeight = (18f * s).sp,
             letterSpacing = 0.sp
         )
     )
